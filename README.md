@@ -57,4 +57,4 @@ Then ask your agent to "write a README for this repo" or "rewrite this README wi
 
 ## License
 
-[GPL-3.0](LICENSE). The fetched READMEs under `research/readmes/` remain with their respective projects under their original licenses. The rewrites under `demo/` are demonstration derivatives of the respective upstream READMEs, kept with attribution under their upstream terms (OpenRazer: GPL-2.0-or-later; wytui, Remark42, LinkNexus and RelayPoint: MIT).
+[AGPL-3.0](LICENSE). The fetched READMEs under `research/readmes/` remain with their respective projects under their original licenses. The rewrites under `demo/` are demonstration derivatives of the respective upstream READMEs, kept with attribution under their upstream terms (OpenRazer: GPL-2.0-or-later; wytui, Remark42, LinkNexus and RelayPoint: MIT).
