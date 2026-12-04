@@ -74,6 +74,37 @@ This is what an LLM writes by default and what v1.0's Laws 1-5 do not
 prohibit: the laws make a README correct; correctness without a sell reads
 as technically confident and commercially inert.
 
+## Pop is not enough: page texture (layer 2)
+
+Fixing only the pitch produces a sharp opener over a beige page. Two more
+measurements over the corpus:
+
+- **Media density**: only 12/102 files carry >2 media blocks — per-feature
+  GIFs are NOT corpus-common — but the files that read as *alive*
+  (QuickSwitch 6, radioactive-state 4, revup 4, supabase-plus 4) cluster at
+  the top of that ranking. Motion sells proportionally to how much of the
+  product is motion.
+- **Voiced headings are a myth**: 0/102 markdown files use "The Problem /
+  The Solution" H2s (Bridge's problem/solution lives in a table and prose,
+  not headings); 3/102 have any voice-y heading. The corpus's pop pages get
+  their texture from **block-type alternation**, not title cleverness:
+  Bridge = praise-the-competitor table → numbered mechanism story → diagram
+  → when/what's-reachable guarantees table → failure-mode prose warning →
+  checked/unchecked roadmap. No two adjacent blocks are the same shape.
+  A wall of six identical bullets after one static screenshot = beige, no
+  matter how good the pitch paragraph is.
+
+Texture moves for an asset-poor repo (the honest ceiling, all evidence-free
+legally): numbered **mechanism story** ("how the thing actually works",
+Bridge/PostHog), **sourced alternatives table** (every external number
+linked + check-dated; give rivals their ✅ — Anthias being free-self-host
+too is a feature of your honesty, not your weakness), one **guarantees/
+failure-mode** block. And ship the asset gap as a capture recipe: a maintainer
+TODO comment specifying exactly the one GIF that would carry the page
+(2-pane: click dashboard → kiosk window flips same instant) rather than
+shipping no media silently or inventing paths. Never fabricate the receipt
+to get the hook — including the media.
+
 ## Pop stays honest
 
 Every move above is bound by Law 1: numbers must be measured, villains must
