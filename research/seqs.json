@@ -1,0 +1,614 @@
+{
+"Abblix__Oidc.Server.md": [
+"toc",
+"why",
+"install",
+"docs",
+"community"
+],
+"AntonioFalcaoJr__EventualShop.md": [
+"why",
+"contributing",
+"deploy",
+"docs",
+"tech",
+"contributing",
+"acknow",
+"license"
+],
+"ArmynC__ArminC-AutoExec.md": [
+"install",
+"roadmap",
+"features",
+"docs",
+"contributing",
+"acknow",
+"sponsors",
+"license"
+],
+"Bonevane__Bridge.md": [],
+"CCOSTAN__Home-AssistantConfig.md": [],
+"CoffeeIsAllYouNeed__Invisible-Driver.md": [
+"sponsors",
+"usage",
+"why",
+"toc",
+"community",
+"architecture",
+"docs",
+"community"
+],
+"Day8__re-frame.md": [
+"why",
+"docs",
+"community",
+"license"
+],
+"EduardaSRBastos__my-essential-toolbox.md": [
+"toc",
+"usage",
+"features",
+"contributing",
+"license"
+],
+"FileShot__FileShotZKE.md": [
+"security",
+"install",
+"usage",
+"architecture",
+"security",
+"demo",
+"security",
+"license"
+],
+"GTruf__Driver-Drowsiness-Detector.md": [
+"why",
+"features",
+"tech",
+"install",
+"trouble",
+"demo"
+],
+"Grigorij-Dudnik__Clean-Coder-AI.md": [
+"acknow"
+],
+"GyulyVGC__sniffnet.md": [
+"contributing",
+"install",
+"features",
+"trouble",
+"acknow",
+"community"
+],
+"Hexworks__zircon.md": [
+"toc",
+"install",
+"features",
+"usage",
+"license",
+"acknow"
+],
+"IgorAntun__node-chat.md": [
+"sponsors",
+"features",
+"install",
+"usage",
+"license"
+],
+"JoyHak__MarkdownToBBCode.md": [
+"docs",
+"usage"
+],
+"JoyHak__QuickSwitch.md": [
+"install",
+"trouble",
+"acknow"
+],
+"L0garithmic__FastColabCopy.md": [
+"why",
+"usage",
+"acknow",
+"sponsors"
+],
+"MananTank__radioactive-state.md": [
+"features",
+"install"
+],
+"Martinsos__edlib.md": [
+"features",
+"toc",
+"contributing",
+"usage",
+"deploy",
+"contributing",
+"acknow",
+"faq"
+],
+"NASA__ogma.md": [
+"toc",
+"install",
+"trouble",
+"usage"
+],
+"NSRare__NSGIF.md": [
+"usage",
+"demo",
+"roadmap",
+"license"
+],
+"PlexRipper__PlexRipper.md": [],
+"PostHog__posthog.md": [
+"toc",
+"install",
+"why",
+"contributing",
+"comparison"
+],
+"QuangquyNguyenvo__Sameko-Dev-CPP.md": [],
+"Redocly__redoc.md": [
+"why",
+"demo",
+"features",
+"usage",
+"comparison",
+"demo",
+"usage",
+"security",
+"contributing"
+],
+"Skydio__revup.md": [
+"install",
+"contributing"
+],
+"Stack-in-a-box__triumphmayflowerclub.com.md": [
+"toc",
+"docs",
+"roadmap",
+"usage",
+"deploy",
+"community"
+],
+"ai__size-limit.md": [
+"usage"
+],
+"aimeos__aimeos-typo3.md": [
+"toc",
+"install",
+"license",
+"docs"
+],
+"alichtman__shallow-backup.md": [],
+"alichtman__stronghold.md": [],
+"amitmerchant1990__electron-markdownify.md": [
+"features",
+"usage",
+"install",
+"acknow",
+"comparison",
+"license"
+],
+"amplication__amplication.md": [
+"why",
+"usage",
+"contributing",
+"docs",
+"contributing",
+"license"
+],
+"aregtech__areg-sdk.md": [
+"install",
+"toc",
+"why",
+"usage",
+"comparison",
+"install",
+"roadmap",
+"license"
+],
+"athityakumar__colorls.md": [],
+"aurumz-rgb__ReviewAid.md": [
+"usage",
+"features",
+"trouble",
+"license"
+],
+"brenocq__implot3d.md": [
+"features",
+"usage",
+"demo",
+"trouble",
+"contributing",
+"license"
+],
+"choojs__choo.md": [
+"toc",
+"features",
+"usage",
+"why",
+"faq",
+"usage",
+"install",
+"license"
+],
+"chroline__well_app.md": [],
+"create-go-app__cli.md": [
+"install",
+"docs",
+"usage",
+"acknow",
+"license"
+],
+"dbt-labs__dbt-core.md": [
+"why",
+"install",
+"community",
+"contributing",
+"license"
+],
+"dmunish__notecharts.md": [
+"why",
+"features",
+"install",
+"usage",
+"license",
+"docs"
+],
+"dmunish__reach.md": [],
+"doomemacs__doomemacs.md": [],
+"dowjones__react-dropdown-tree-select.md": [
+"toc",
+"demo",
+"install",
+"usage",
+"faq",
+"contributing",
+"license",
+"contributing"
+],
+"dsplce-co__supabase-plus.md": [
+"features",
+"toc",
+"install",
+"usage",
+"tech",
+"license"
+],
+"dutrevis__spark-resources-metrics-plugin.md": [
+"toc",
+"usage",
+"architecture",
+"roadmap"
+],
+"electrikhq__slate.md": [
+"toc",
+"why",
+"demo",
+"features",
+"install",
+"usage",
+"tech",
+"docs",
+"contributing",
+"security",
+"license"
+],
+"emalderson__ThePhish.md": [
+"toc",
+"why",
+"usage",
+"install",
+"usage",
+"contributing",
+"license",
+"why",
+"acknow"
+],
+"eylon-44__Buzz-OS.md": [
+"install",
+"features"
+],
+"feberts__python-game-server.md": [
+"why",
+"contributing",
+"license"
+],
+"github-changelog-generator__github-changelog-generator.md": [
+"install",
+"usage",
+"roadmap",
+"features",
+"faq",
+"contributing",
+"community",
+"license"
+],
+"gitpoint__git-point.md": [
+"toc",
+"why",
+"features",
+"community",
+"contributing",
+"sponsors"
+],
+"gofiber__fiber.md": [
+"install",
+"features",
+"why",
+"trouble",
+"contributing"
+],
+"gowebly__gowebly.md": [
+"features",
+"install",
+"usage",
+"why",
+"license"
+],
+"gui-cs__Terminal.Gui.md": [
+"contributing",
+"install"
+],
+"haesleinhuepf__bia-bob.md": [
+"usage",
+"trouble",
+"install",
+"usage",
+"contributing",
+"comparison"
+],
+"hmpl-language__hmpl.md": [
+"why",
+"usage",
+"why",
+"features",
+"install",
+"community",
+"contributing",
+"why",
+"roadmap",
+"license"
+],
+"htmlhint__HTMLHint.md": [
+"toc",
+"usage"
+],
+"httpie__httpie.md": [
+"install",
+"features",
+"usage",
+"community",
+"contributing"
+],
+"hywax__mafl.md": [
+"features",
+"install",
+"acknow",
+"license"
+],
+"iharsh234__WebApp.md": [
+"demo",
+"tech",
+"acknow"
+],
+"ivanperez-keera__Yampa.md": [
+"features",
+"toc",
+"install",
+"usage",
+"architecture"
+],
+"karan__joe.md": [
+"features",
+"install",
+"usage",
+"contributing"
+],
+"kopach__karma-sabarivka-reporter.md": [
+"toc",
+"features",
+"license"
+],
+"lobehub__lobe-chat.md": [
+"features",
+"docs",
+"contributing"
+],
+"lobehub__sd-webui-lobe-theme.md": [
+"install",
+"features",
+"contributing"
+],
+"ma-shamshiri__Human-Activity-Recognition.md": [],
+"ma-shamshiri__Pacman-Game.md": [],
+"ma-shamshiri__Spam-Detector.md": [],
+"mkosir__react-parallax-tilt.md": [
+"install",
+"features",
+"usage",
+"contributing"
+],
+"nhn__tui.editor.md": [
+"features"
+],
+"owloops__updo.md": [
+"features",
+"toc",
+"install",
+"usage",
+"architecture",
+"community"
+],
+"php-censor__php-censor.md": [
+"tech",
+"features",
+"roadmap",
+"install",
+"roadmap",
+"usage",
+"docs",
+"license"
+],
+"priyavrat-misra__xrays-and-gradcam.md": [
+"toc",
+"why",
+"usage",
+"docs"
+],
+"refinedev__refine.md": [
+"why",
+"install",
+"features",
+"docs",
+"contributing",
+"license"
+],
+"release-it__release-it.md": [
+"install",
+"usage",
+"install",
+"usage",
+"comparison",
+"roadmap",
+"trouble",
+"docs",
+"license"
+],
+"rstacruz__hicat.md": [
+"install",
+"acknow"
+],
+"ryanoasis__nerd-fonts.md": [
+"trouble",
+"toc",
+"features",
+"install",
+"contributing",
+"why",
+"roadmap",
+"license"
+],
+"sebyddd__SDVersion.md": [
+"tech",
+"install",
+"usage",
+"security",
+"contributing",
+"license"
+],
+"serpro69__kotlin-faker.md": [
+"toc",
+"why",
+"tech",
+"install",
+"usage",
+"deploy",
+"contributing",
+"acknow",
+"license"
+],
+"shama__gaze.md": [
+"usage",
+"docs",
+"comparison",
+"contributing",
+"why",
+"license"
+],
+"shivrajsinhzala__transit-timetables.md": [
+"deploy",
+"license",
+"comparison"
+],
+"shriyanyamali__JurisMercatus.md": [
+"features",
+"demo",
+"contributing",
+"architecture",
+"install",
+"usage",
+"contributing",
+"license",
+"community"
+],
+"sidneycadot__oeis.md": [],
+"sindresorhus__pageres.md": [
+"install",
+"usage",
+"tech",
+"comparison"
+],
+"sourcerer-io__sourcerer-app.md": [],
+"sr6033__lterm.md": [],
+"stevenfoncken__multitool-for-spotify-php.md": [
+"toc",
+"install",
+"features",
+"roadmap",
+"community",
+"contributing",
+"acknow"
+],
+"sultan99__react-on-lambda.md": [
+"features",
+"usage",
+"install",
+"usage",
+"community"
+],
+"sulu__sulu.md": [
+"install",
+"features"
+],
+"supunlakmal__thismypc.md": [
+"demo",
+"architecture",
+"why",
+"docs",
+"contributing",
+"usage"
+],
+"teles__array-mixer.md": [
+"toc",
+"docs",
+"install",
+"usage",
+"contributing",
+"license",
+"acknow"
+],
+"thelounge__thelounge.md": [
+"why",
+"install"
+],
+"themerdev__themer.md": [
+"toc",
+"install",
+"docs",
+"usage",
+"architecture",
+"contributing"
+],
+"treeverse__dvc.md": [],
+"vhesener__Closures.md": [],
+"voltagent__voltagent.md": [
+"install",
+"usage",
+"docs",
+"contributing",
+"license"
+],
+"xnbox__DeepfakeHTTP.md": [],
+"yeaight7__awesome-ai-devtools.md": [
+"why",
+"comparison",
+"roadmap"
+],
+"yvann-ba__ft_transcendence.md": [
+"usage"
+],
+"zenml-io__zenml.md": [
+"install",
+"usage",
+"contributing"
+]
+}

@@ -1,7 +1,7 @@
 ---
 name: readme-authoring
 description: Write dual-audience READMEs for apps, libraries and CLIs.
-version: 0.4.0
+version: 0.5.0
 author: quartztester, Hermes Agent
 license: AGPL-3.0
 platforms: [linux, macos, windows]
@@ -13,7 +13,7 @@ metadata:
 
 # README authoring
 
-Write or de-verbose a project README so non-technical and technical readers both get what they need without wading through detail. The pattern is distilled from two independent corpora — 21 heavily-starred repos (Godot, Invidious, Vaultwarden, Docusaurus, czkawka, FileConverter, Monkeytype, organicmaps, QGIS; 172 to 118k stars) and **all 102 curated examples of awesome-readme** — plus 9 architecture docs, 7 canonical essays (Preston-Werner, thoughtbot, yegor256, matklad, changelog, TOAST UI's measured case study, READMINE), and the standard-readme spec. Full evidence: `references/awesome-readme.md`; per-archetype playbooks: `references/archetypes.md`.
+Write or de-verbose a project README so non-technical and technical readers both get what they need without wading through detail. The pattern is distilled from two independent corpora — 21 heavily-starred repos (Godot, Invidious, Vaultwarden, Docusaurus, czkawka, FileConverter, Monkeytype, organicmaps, QGIS; 172 to 118k stars) and **all 102 curated examples of awesome-readme** (first screens of all 102 read directly; nine exemplars dissected line-by-line in `references/anatomy.md`) — plus 9 architecture docs, 7 canonical essays (Preston-Werner, thoughtbot, yegor256, matklad, changelog, TOAST UI's measured case study, READMINE), and the standard-readme spec. Full evidence: `references/awesome-readme.md`; data-mined section orders and genre skeletons: `references/formats.md`; per-archetype playbooks: `references/archetypes.md`.
 
 ## What the sample proved
 
@@ -95,7 +95,8 @@ The corpus's clearest quality signal. Pick the ones that fit the project:
 - Name easy to mispronounce? Say so (HTTPie: "pronounced _aitch-tee-tee-pie_").
 - Features are benefits, not implementations: "Finds duplicate files even when they're renamed" beats "Uses xxHash with caching". The house shape: verb + **bold object** (sniffnet), or **Bold name** - benefit clause (Terminal.Gui); link each bullet to its docs section when a docs site exists (fiber).
 - Tables where axes exist (options/defaults, platforms, you-want→you-get, requirement→install command); bullets for single-axis capabilities. Never swap.
-- Examples: caption + ONE command per block (httpie); heading = the user's scenario, body = the command (joe, shallow-backup's Recipes); expected output as a trailing comment `// => …` (fiber); config edits as ```diff fences with +/- lines (size-limit); dual ESM+CommonJS / ObjC+Swift variants where ecosystems fork.
+- Examples: caption + ONE command per block (httpie); expected output after every command — `// => …` comment, pasted real stdout, or "Running it should output X" (choo, size-limit, edlib); ladder: simplest runnable case first, one new concept per step (hicat); heading = the user's scenario, body = the command (joe, shallow-backup's Recipes); config edits as ```diff fences with +/- lines (size-limit); dual ESM+CommonJS / ObjC+Swift variants where ecosystems fork; options/flags documented in one mechanical shape (Type/Default/one sentence, pageres) and closed with "appropriate when…" decision hints (edlib)
+- Claim → evidence, same breath: numbers link their measurement, user logos link receipts (size-limit's percentages link the exact commits), gallery images link the notebook/code that produced them (notecharts)
 - Sentence-case headings; no emoji in headings (anchors break, raw files age badly; the corpus's 24% emoji-in-heading rate is concentrated in the weakest third); no bolded-label bullets
 - Banned: "This repository contains", "Welcome to", "Whether you're a beginner or an expert", "In today's fast-paced world", "Let's dive in", "blazing-fast", "seamless", "powerful", "comprehensive", "robust", "delve", "showcase", "testament"
 - Say "is", not "serves as" or "stands as"
@@ -193,6 +194,7 @@ House style (only 3% of exemplars run it): footer only, never a "Stargazers" con
 - [ ] Library/CLI: copy-paste usage snippet within the first screen; dual-module variants where relevant
 - [ ] 5-10 feature bullets, one line each, benefit-phrased (or omitted for tiny tools)
 - [ ] Install is copy-paste, branched by intent, default marked, ends in a verify command or shown success output; downloads use `/releases/latest/download/…`
+- [ ] Every teaching command shows its expected output (stdout paste, `// =>`, or "should output X")
 - [ ] Total under 200 lines for apps (hard cap 250); libraries longer only while every section passes the depth rule
 - [ ] One honesty artifact present (Limitations / "not for you if" / status badge / benchmark conditions)
 - [ ] Every image path exists in the repo; `scripts/link_check.sh` reports every URL resolving; no imgur/Dropbox hosts, no tracking pixels
