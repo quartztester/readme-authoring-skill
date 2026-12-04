@@ -1,7 +1,7 @@
 ---
 name: readme-authoring
-description: Write dual-audience READMEs for apps, libraries and CLIs.
-version: 1.1.0
+description: Reconstruct dual-audience READMEs that sell; brevity budgets enforced.
+version: 1.2.0
 author: quartztester, Hermes Agent
 license: AGPL-3.0
 platforms: [linux, macos, windows]
@@ -66,7 +66,9 @@ Banned everywhere: "This repository contains", "Welcome to", "Whether you're a b
 
 Laws 1-5 make a README correct; correct without a sell is inert. Across the corpus, pop is not GIFs or badges (GIF presence is actually *inverse* to stars) — it is sentence engineering in the pitch, seven moves with named exemplars in `references/appeal.md`: open on the villain, not the category ("The hard part of a C++ system is rarely the algorithm. It is the **threads**, the **IPC**… Areg takes that work off your hands"); experience-check for suffering audiences ("If you've done data visualization in Python before…"); one visceral number or metaphor the reader can repeat at dinner ("100 screenshots from 10 websites in just over a minute"; "A `.gitignore` magician in your command line"); verb-movie instead of adjective-inventory ("checks every commit, calculates the real cost, throws an error"); you-empowerment close ("Focus on writing your code. The CLI will take care of the rest."); rhythm — one three-word fragment landing alone ("Cross-platform. Intuitive. Reliable."); receipts that borrow status ("used by FileShot.io", "built from the best parts of other fine watch libs"). The flat signature to edit out: *"X is a Y for Z. It supports A, B, and C."* — noun-definition plus inventory is the LLM default and dies on sight. Pop stays under Law 1: every hook must have a receipt; no demo and no numbers yet, sell the mechanism and the villain honestly.
 
-A good pitch over a uniform page is still beige — **texture is layer 2**: pop pages alternate block types (mechanism story, guarantees table, sourced alternatives table, prose warning, diagram, media) so no two adjacent blocks share a shape; the alive files cluster at the top of the media-density ranking (12/102 carry >2 media blocks — QuickSwitch 6, revup 4). Asset-poor repos: write the mechanism story and the check-dated alternatives table, and ship the media gap as a maintainer capture-recipe TODO comment, never invented paths or fabricated receipts. Details + measurements: `references/appeal.md`.
+A good pitch over a uniform page is still beige — **texture is layer 2**: pop pages alternate block types (mechanism story, guarantees table, sourced alternatives table, prose warning, diagram, media) so no two adjacent blocks share a shape; the alive files cluster at the top of the media-density ranking (12/102 carry >2 media blocks — QuickSwitch 6, revup 4). Asset-poor repos: write the mechanism story and the check-dated alternatives table, and ship the media gap as a maintainer capture-recipe TODO comment, never invented paths or fabricated receipts.
+
+Both layers obey the **budget law** — brevity is how pop lands: corpus pitch median is 24 words (p90 66) and the loudest files are ≤12 ("…zero-knowledge encryption used by FileShot.io.", "Cross-platform. Intuitive. Reliable."). The seven moves are a menu, not a script: pick two. Hard caps: pitch ≤35 words, feature bullets ≤12 words benefit-only (implementations live in the mechanism story), subtitle ≤14, table cells ≤4. Texture replaces prose, never adds sections.
 
 ## Assembly
 
@@ -144,5 +146,5 @@ Hero = the product doing its main job; script CLI GIFs with `vhs` so they regene
 - [ ] **L3** genre picked and served consistently; first section matches the genre; contributing before license; license last; nothing inlined that Law 3 says to link; app ≤250 lines; every cut fact has a home; TOC anchors resolve
 - [ ] **L4** every fence atomic and actually executed; diff fences for config edits; CI workflow filename verified; `/releases/latest/download/…` links; gotcha callouts at bite points
 - [ ] **L5** slop list clean; voice only in Philosophy/FAQ/pronunciation slots; sentence-case headings, no emoji in headings, one H1
-- [ ] **L6** pitch opens on villain or experience-check, contains one repeatable number/metaphor, closes on the reader's future; no noun-definition+inventory opener; every hook carries a Law-1 receipt
+- [ ] **L6** pitch ≤35 words opening on villain or experience-check; feature bullets ≤12 words, benefit-only; no two adjacent blocks share a shape; every hook carries a Law-1 receipt; texture replaced prose rather than adding sections
 - [ ] **House** every image path exists; `scripts/link_check.sh` green; no imgur/Drive hosts or tracking pixels; no personal data or plaintext personal emails; monetization below all content, asked once; badge row ≤6 and uniform

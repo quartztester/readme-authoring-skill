@@ -105,6 +105,26 @@ TODO comment specifying exactly the one GIF that would carry the page
 shipping no media silently or inventing paths. Never fabricate the receipt
 to get the hook — including the media.
 
+## Brevity is the delivery mechanism (the budget law)
+
+Measured pitch lengths across the 96 extractable first paragraphs: **median
+24 words**, p25 15, p75 45, p90 66. The loud files sit at the SHORT end, not
+the long one: "Client-side, open-source zero-knowledge encryption used by
+FileShot.io." (7 words); "Application to comfortably monitor your network
+traffic. Cross-platform. Intuitive. Reliable." (10); "`stronghold` is the
+easiest way to securely configure your Mac." (10); "Generic CLI tool to
+automate versioning…" (11). Only >90-word files: Bridge (155 — earns it by
+making the whole page the story) and two bottom-quartile files. The seven
+moves are a menu, not a script: **pick two, ship, get out**. Stacking all
+seven into one paragraph produces a 130-word pitch — a real regression this
+skill shipped in its own demo before the corpus numbers caught it. Word
+budgets: pitch ≤35 words (aim ~24 + optional rhythm fragment on its own
+line); feature bullets ≤12 words benefit-only (implementations belong in the
+mechanism section, not the menu); subtitle ≤14 words; every table cell ≤4
+words where possible; no two adjacent blocks same shape (texture) AND page
+short (brevity) — texture justifies itself by replacing prose, never by
+adding sections.
+
 ## Pop stays honest
 
 Every move above is bound by Law 1: numbers must be measured, villains must
