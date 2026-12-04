@@ -1,7 +1,7 @@
 ---
 name: readme-authoring
 description: Write dual-audience READMEs for apps, libraries and CLIs.
-version: 0.5.0
+version: 1.0.0
 author: quartztester, Hermes Agent
 license: AGPL-3.0
 platforms: [linux, macos, windows]
@@ -13,99 +13,92 @@ metadata:
 
 # README authoring
 
-Write or de-verbose a project README so non-technical and technical readers both get what they need without wading through detail. The pattern is distilled from two independent corpora — 21 heavily-starred repos (Godot, Invidious, Vaultwarden, Docusaurus, czkawka, FileConverter, Monkeytype, organicmaps, QGIS; 172 to 118k stars) and **all 102 curated examples of awesome-readme** (first screens of all 102 read directly; nine exemplars dissected line-by-line in `references/anatomy.md`) — plus 9 architecture docs, 7 canonical essays (Preston-Werner, thoughtbot, yegor256, matklad, changelog, TOAST UI's measured case study, READMINE), and the standard-readme spec. Full evidence: `references/awesome-readme.md`; data-mined section orders and genre skeletons: `references/formats.md`; per-archetype playbooks: `references/archetypes.md`.
+Reconstructed from the evidence, not from README folklore. Evidence base: **all 102 curated awesome-readme examples** (first screens of all 102 read directly; nine dissected line-by-line in `references/anatomy.md`; section orders mined from all 102 skeletons in `references/formats.md`), 21 heavily-starred apps (Godot, Invidious, Vaultwarden, Monkeytype… 172→118k stars), 9 architecture docs, 7 canonical essays (Preston-Werner, thoughtbot, yegor256, matklad, TOAST UI's measured case study…), the standard-readme spec. Full stats: `references/awesome-readme.md`; per-archetype playbooks: `references/archetypes.md`.
 
-## What the sample proved
+Use for: writing a new README, de-verbosing a bloated or AI-generated one, reviewing one. Rewriting a README you don't own (demo, showcase, PR draft): `references/demo-rewrite.md`. Not for: docs sites, API references, CONTRIBUTING.md, SECURITY.md, profile READMEs.
 
-- Two species: starred apps median 126 lines/~7 KB; the awesome-readme corpus median 232 lines/10.3 KB. Stars reward brevity, curation rewards craft; the genre decides which you serve.
-- Star count changes nothing: >1k-star and sub-1k examples are indistinguishable on length, TOC, badges. Quality is a writing choice, not a popularity tax.
-- First screen of the best examples, every time: logo → one-line pitch → small truthful badge row → one visual proof → quick links. Curator notes across 102 repos rank exactly that: pitch 70, demo visual 69, logo 66, badges 60, install 46.
-- 91% lead with an image; 33% carry a TOC — and only above ~300 lines (median 305 with TOC vs 198 without; 3/102 under 150).
-- Depth lives behind links: install sections hold ~20 words of copy-paste plus pointers; `<details>` carries the middle (~40% of the curated corpus).
-- The strongest signal in the whole corpus: **disclosed truth beats polish.** Limitations sections, honest losing cells in comparison tables, "not for you if" disqualifiers, verify-after-install, benchmark conditions footnoted — these recur in the best files and vanish in the worst.
+## The model
 
-## When to use
+A landing page with exactly two readers. **Visitor**: "what is this, what does it look like, can I use it?" — reads the first screen, then bails or installs. **Evaluator**: "does CI pass, how do I run it, what's the license?" — jumps between badges, install, links. Inline only what one of them needs right there; everything else is a link. (A third reader is arriving: AI agents — served by one collapsed `<details>` naming MCP/llms.txt endpoints, but only when those endpoints exist.)
 
-- Writing a README for a new app, tool, library, or self-hosted service
-- Rewriting an AI-generated or bloated README
-- Rewriting a README you don't own (demo, showcase, PR draft): follow `references/demo-rewrite.md`
-- Reviewing a README against the checklist
+Two measured facts kill most conventional wisdom: star count changes nothing about good format (>1k-star and sub-1k curated examples are statistically identical on length, TOC, badges — quality is a writing choice), and there is **no dominant template** (19/102 curated files have no clean heading flow; no 6-section signature repeats more than twice). What separates good from bad is five laws:
 
-Don't use for: documentation sites, API references, CONTRIBUTING.md, SECURITY.md, profile READMEs.
+### Law 1 — claim → evidence, same breath
 
-## The two readers
+The corpus's only reliable quality signal: disclosed truth beats polish.
 
-1. **Non-technical visitor**: "What is this? What does it look like? Can I use it?" Reads top down, stops at the install section.
-2. **Technical evaluator**: "Does CI pass? How do I run it? What's the license?" Skims badges, jumps to install, follows links for depth.
+- Numbers link their measurement; benchmarks carry conditions — hardware, OS, date, raw-data link, ideally a "measure your machine" recipe (areg-sdk). Undated chart PNGs rot silently.
+- User logos link receipts: size-limit's "reduced 25%" links the exact commit. Gallery images link the notebook that produced them (notecharts).
+- Every command shows its expected output — pasted stdout, `// => …`, "Running it should output X" — so the reader can tell success from failure (edlib, choo, size-limit).
+- Honesty artifacts, pick those that fit: Limitations section; **"not for you if…"** disqualifier (slate); maturity badges over hype (`Status-Working Prototype`, Bridge); unchecked roadmap boxes; comparison tables containing rows you lose — the honest ❌ sells every ✅ beside it; support boundaries stated bluntly (PostHog self-host: "we do not provide customer support"); machinery you can't vouch for gets disclosed (ogma's machine-translation note).
+- No "Coming soon" install paths; omit until shipped. Quantify or delete: every unquantified superlative in the corpus co-occurs with typos.
 
-The first screen belongs to reader 1. Everything after serves reader 2 and links out for depth. (A third audience is emerging — AI agents; PostHog and slate serve them with one collapsed `<details>` block carrying the MCP/llms.txt pointer. Add it only when those endpoints exist.)
+### Law 2 — the first screen is the contract
 
-## First: pick the genre, then the archetype
+Curator notes across the 102 rank exactly what earns inclusion: pitch (70 mentions), demo visual (69), logo (66), badges (60). 91% lead with an image. The contract, in order: **logo/banner → one-sentence pitch → ≤6 true badges → one proof visual → quick links**. Proof ranks: live demo link > GIF of the thing working > screenshot > none; none gets a TODO marker in the draft, never an invented path, never shipped. One exception overrides the contract: a state-changing warning (deprecation, version wall) legitimately outranks the pitch (dbt, tui.editor).
 
-- **App / self-hosted service**: a landing page. ~126-line median, install + screenshots, depth behind links.
-- **Library / CLI / UI component**: usage documentation. The code example is the product demo: pitch, one-line invocation within the first screen, install with a declared default, usage ladder, options table, FAQ. 250-line medians and 4-8 code blocks are normal here; lint snippets like code — a stale example is a bug.
-- Neither genre inlines architecture prose: link `ARCHITECTURE.md` (esbuild/Tauri/Redis/matklad pattern: principles, codemap answering "where's the thing that does X?", invariants; never synced to code, revisited twice a year).
+### Law 3 — genre chooses the shape
 
-Then open `references/archetypes.md` and take the moves for the matching archetype (library, CLI, desktop, mobile, web service, framework, hardware, data science, plugin, personal/showcase, catalog). Mixed products split like pageres ↔ pageres-cli: name both parts up top, cross-link, never duplicate.
+- **App / service**: a landing page — curated median 126 lines. Install + proof, depth behind links. **Library / CLI / component**: usage documentation — medians ~250 lines, 4-8 code blocks; the usage snippet IS the product demo. Serve one genre; a file serving both serves neither.
+- The first real section is a genre decision, not a template slot: install (23/102 — library default), why/motivation (19 — when the category needs justifying), features (16 — app default), usage (9 — snippet-as-pitch).
+- Obey the mined partial orders (counts 20:0 to 27:6): install before usage; usage before contributing; **contributing before license — never violated**; when a Why exists it leads; license closes the file (31/83).
+- Depth is progressive: 10-word pitch → 4-word bullets → one-command example → `<details>` → external docs via arrow links ("→ See [docs] for more details" — release-it repeats it ten times).
+- Never inline: architecture prose (link `ARCHITECTURE.md` — esbuild/Tauri/Redis/matklad pattern), API reference beyond a small lib's surface, changelogs, full flag lists, dev setup, long credits. QuickSwitch's 562-line inlined manual is the cautionary classic.
+- Then take the archetype's moves from `references/archetypes.md` (library, CLI, desktop, mobile, service, framework, hardware, data science, plugin, personal, catalog, agent-facing). Mixed products split like pageres ↔ pageres-cli: name both parts, cross-link, never duplicate.
 
-## Structure, in order
+### Law 4 — snippets are code
 
-Start from `templates/README-template.md` and delete what doesn't apply:
+A stale example is a bug; docs get code discipline:
 
-1. Centered logo or banner (width 160-400), linked to the website if there is one
-2. `# Project name` plus a one-sentence pitch as subtitle
-3. Badge row, 6 max, all true, all linking to their measurement
-4. One line of quick links (Website, Docs, Chat, Donate — only links that exist); past ~150 lines an anchor-pill row (`[Get started](#get-started) | [Usage](#usage)`) comes before any full TOC; TOC earns its place only past ~300 lines, collapsed in `<details>` past ~400
-5. Hero screenshot or short GIF of the product doing its main job, one-line caption; a live demo or deploy button beats both when one exists
-6. `## Features`: 5-10 one-line bullets, benefit first
-7. `## Quick start`, split by audience: "Using it" (download, public instance, stores) and "Running it yourself" (Docker, package manager, CLI); ends with a verify command or the expected success output; link to full docs
-8. `## Documentation`: one line plus link (omit when the README is the docs)
-9. `## Community`: chat, forum, issue tracker
-10. `## Contributing` and `## License`: one line each
-11. Star History chart as the footer, or nothing — never a stargazer chart as a content section
+- One command or one config edit per fence; config edits as ```diff fences with +/- lines; caption each fence, heading = the user's scenario.
+- Ladder: simplest runnable case first, one new concept per step (hicat's three fences are the whole model).
+- Options in one mechanical shape — `Type:` / `Default:` / one sentence (pageres) — so the API reads like a table; close each with "appropriate when…" decision hints (edlib).
+- CLIs may paste `--help` output as the flag reference: stays true, zero drift. Dual ESM+CommonJS (or ObjC+Swift) variants where ecosystems fork.
+- Before referencing anything real: execute every command, read `.github/workflows/` for the actual CI filename, use `/releases/latest/download/…` URLs, verify every image path exists.
 
-A gotcha every user hits (system dependency, unstable paths, unsigned binary) gets a `> [!WARNING]`/`[!NOTE]` callout at the step where it bites (GitHub alert syntax is house style now, replacing bold-text notices), expanded in a `<details>` block lower down. Libraries: usage snippet slots between Features and Quick start.
+### Law 5 — voice is quarantined
 
-## The depth rule
+Personality is a feature with a zip code: Philosophy, FAQ, naming jokes, pronunciation notes ("pronounced _aitch-tee-tee-pie_") carry the voice; the pitch and the API stay dry. The pitch itself: what it does and how you use it, one plain paragraph — FileConverter's model sentence; trigger-moment openers (QuickSwitch) when the pain is concrete; generous-then-gap positioning against named incumbents when rivals exist ("matplotlib: excellent for publication-quality statics, but…").
 
-The README is a landing page; depth lives behind links. When rewriting, nothing factual is deleted: it either stays or gets a linked home (`docs/`, wiki, website, upstream README anchor).
+Banned everywhere: "This repository contains", "Welcome to", "Whether you're a beginner or an expert", "In today's fast-paced world", "Let's dive in", "blazing-fast", "seamless", "powerful", "comprehensive", "robust", "delve", "showcase", "testament". Say "is", not "serves as". No rhetorical-question openers, no rule-of-three padding, no emoji in headings (concentrated in the corpus's weakest third; anchors break), sentence-case headings, tables only where axes exist, GIFs augment steps never replace them.
 
-- Sections up to ~300 words stay inline without question; 300-500 words tighten first; past ~500 words or a config table past ~15 rows, content moves out. Prefer an existing home over creating `docs/`; create `docs/` only when several sections genuinely overflow.
-- When there is nothing to link and the content is secondary (FAQ, alternative install methods, long tables, background prose), a `<details>` block keeps it quiet: write the summary informative while collapsed; never collapse install or usage; never hide H2s inside.
-- The linking device that all the best exemplars use: each topic ≤1 paragraph, then "→ See [docs] for more details" (release-it repeats it ten times; HTTPie arrow-links it: "[Installation instructions →]").
-- Never inline: architecture deep-dives, API references beyond a small lib's surface, changelogs, full CLI flag lists, dependency catalogs, dev-environment setup (one-line link under Contributing), long credits. QuickSwitch's 562-line inlined manual is the cautionary classic.
-- Test for every line: does it help a first-time visitor decide "should I install this?" or "how do I run it?" If not, cut or collapse it.
+## Assembly
 
-## Honesty sells
+`templates/README-template.md` is a parts bin, not a form. Include per trigger, order per Law 3:
 
-The corpus's clearest quality signal. Pick the ones that fit the project:
+| part | include when | shape |
+|---|---|---|
+| pitch | always | one paragraph; quantified where a number exists; no bullets, no hard wraps inside |
+| Why / positioning | category needs justifying | generous-then-gap vs named incumbents; a disqualifier paragraph works better than a brag |
+| proof visual | near-always | hero shows the product doing its main job; one-line caption; order galleries by task flow, ≤6 shots, 3-column table keeps them tidy |
+| badges | all three rules hold | true, links its measurement, infra alive — see Badges |
+| quick links | links exist | one line, Website first; anchor-pill row past ~150 lines; TOC only past ~300, `<details>` past ~400 |
+| Features | apps yes, libraries skip | 5-10 one-liners, benefit-phrased (never implementations), **bold payload word**; "you-want→you-get" tables beat bullets for choice-stage products |
+| install | always | see Install mechanics |
+| usage ladder | library/CLI | Law 4 |
+| comparison | real rivals | rows you lose included; self-graded strawmen are worse than none |
+| limitations | ≥1 honesty artifact | Law 1 menu |
+| FAQ | recurring real questions | `<details>`; jargon etymology welcome (edlib decodes HW/SW) |
+| community / contributing | always | one line + link each; contributing NEVER after license |
+| acknowledgements | always | upstreams, inspirations, the humans behind borrowed parts ("created and supported by @handle") |
+| sponsors / monetization | established only | below all content, economics explained before the ask, asked once |
+| agent block | MCP/llms.txt exist | one collapsed `<details>` naming them |
+| Star History | non-zero stars | footer snippet, never a content section: `[![Star History Chart](https://api.star-history.com/svg?repos=OWNER/REPO&type=Date)](https://star-history.com/#OWNER/REPO&Date)` |
 
-- A Limitations section, or a **"Not for you if…"** paragraph naming who should leave (slate). Organic Maps' "Why" is the exception-that-brands; a plain disqualifier works for everyone else.
-- Comparison tables that include rows you lose — the honest ❌ sells every ✅ next to it (Clean-Coder-AI "Terminal only"; areg-sdk's "choose something else when"). Self-graded strawman tables are the anti-pattern.
-- Status/maturity badges over hype: `Status-Working Prototype` (Bridge); no "Coming soon" install paths — omit until shipping (supabase-plus got caught).
-- Benchmarks carry conditions: hardware, OS, message size, date, raw-data link — and ideally a runnable "measure your machine" recipe (areg-sdk). Undated chart PNGs rot silently.
-- Quantify or delete: "10-50x faster", "4kb", "100 screenshots in just over a minute". Every unquantified superlative in the corpus co-occurs with typos; every quantified one reads as trustworthy.
-- Disclose what external machinery can't guarantee (NASA ogma: the LLM-translation flag ships with a `[!NOTE]` refusing to vouch for its output), and state support boundaries bluntly (PostHog: "We do not provide customer support" for self-host).
+**Depth gate, every section**: ≤300 words inline; 300-500 tighten first; >500 words or a >15-row table moves to an existing docs home — else a `<details>` block (informative summary while collapsed, no H2s inside, never around install/usage). Nothing factual gets deleted: every cut fact keeps a home. Don't create `docs/` to park one section. Hard caps: app ~200 lines (250 max); libraries longer only while every section passes the gate.
 
-## Writing rules
+## Install mechanics
 
-- Pitch model (FileConverter): "**File Converter** is a very simple tool which allows you to convert and compress one or several file(s) using the context menu of Windows Explorer." What it does and how you use it, one sentence. Trigger-moment openers (QuickSwitch, Sameko) are the upgrade when the pain is concrete.
-- Position against named incumbents in generous-then-gap form: "matplotlib: excellent for publication-quality statics, but…" then the gap (notecharts); or the gap-framed one-liner (refine: "the sweet spot between low/no code and starting from scratch").
-- The pitch is one plain paragraph: no bullets, no hard wraps inside (yegor256); bullets belong to Features. ai/size-limit is the model — paragraph, then benefit bullets with **bold** on the payload word.
-- Name easy to mispronounce? Say so (HTTPie: "pronounced _aitch-tee-tee-pie_").
-- Features are benefits, not implementations: "Finds duplicate files even when they're renamed" beats "Uses xxHash with caching". The house shape: verb + **bold object** (sniffnet), or **Bold name** - benefit clause (Terminal.Gui); link each bullet to its docs section when a docs site exists (fiber).
-- Tables where axes exist (options/defaults, platforms, you-want→you-get, requirement→install command); bullets for single-axis capabilities. Never swap.
-- Examples: caption + ONE command per block (httpie); expected output after every command — `// => …` comment, pasted real stdout, or "Running it should output X" (choo, size-limit, edlib); ladder: simplest runnable case first, one new concept per step (hicat); heading = the user's scenario, body = the command (joe, shallow-backup's Recipes); config edits as ```diff fences with +/- lines (size-limit); dual ESM+CommonJS / ObjC+Swift variants where ecosystems fork; options/flags documented in one mechanical shape (Type/Default/one sentence, pageres) and closed with "appropriate when…" decision hints (edlib)
-- Claim → evidence, same breath: numbers link their measurement, user logos link receipts (size-limit's percentages link the exact commits), gallery images link the notebook/code that produced them (notecharts)
-- Sentence-case headings; no emoji in headings (anchors break, raw files age badly; the corpus's 24% emoji-in-heading rate is concentrated in the weakest third); no bolded-label bullets
-- Banned: "This repository contains", "Welcome to", "Whether you're a beginner or an expert", "In today's fast-paced world", "Let's dive in", "blazing-fast", "seamless", "powerful", "comprehensive", "robust", "delve", "showcase", "testament"
-- Say "is", not "serves as" or "stands as"
-- No rhetorical questions answered in the next sentence; no rule-of-three padding
-- GIFs augment written steps, never replace them (readmine): skimmers read faster than they watch, and embeds get blocked.
+- Branch by intent: end-user download vs dev build; local vs global (with a why sentence); deploy persona (Docker compose / bare Node / hypervisor script). Trivial OS differences go in ONE commented block (`# macOS and Linux, Homebrew` / `# OR for Windows`); real prerequisite differences get separate collapsed blocks.
+- Declare the default ("### Swift Package Manager (Recommended)"); put a zero-install path first when the ecosystem has one (`npx`, `go run …@latest`, one-click deploy, Colab).
+- Every path ends in the same verify command or verbatim success output; GUI installs end with a visible proof step.
+- Downloads: `/releases/latest/download/FILE`; "only download from these places" for binaries; pre-empt OS friction under the buttons (SmartScreen click path + VirusTotal link).
+- Requirements table maps each dependency to its install command; state minimum versions with the reason; bold the disqualifiers ("**Windows isn't supported**").
+- Gotcha callouts (`> [!WARNING]` / `[!NOTE]`) at the step where they bite, expanded in `<details>` below — not in a distant Troubleshooting section.
 
 ## Badges
 
-6 max, every one true and externally falsifiable, each linking to its measurement — coverage badge to the coverage report (create-go-app's 88%-badge-linked-to-repo is the documented fraud), never to the badge image itself (JurisMercatus hrefs all badges to img.shields.io). No self-asserted badges ("Maintained-yes", "Documentation-complete", hardcoded coverage numbers): if nothing external computes it, no badge. CI badges embed the real workflow filename: read `.github/workflows/` first. Badge-rot audit before shipping: Travis, AppVeyor, Coveralls, gitter, LGTM, freenode are dead infrastructure — a lit dead badge is a maintenance lie. Zero badges is fine (size-limit, joe, hicat). Row discipline (yegor256): ≤5 per line, uniform height per line, grouped by meaning (health row vs meta row). Common snippets, replacing OWNER/REPO:
+≤6, each true, externally falsifiable, linking its measurement — coverage badge to the coverage report (create-go-app's badge-to-repo is the documented fraud), never to the badge image itself. No self-asserted badges ("Maintained-yes", hardcoded percentages): if nothing external computes it, no badge. Dead-infra audit before shipping: Travis, AppVeyor, Coveralls, gitter, LGTM, freenode — a lit dead badge is a maintenance lie. Zero badges is fine (size-limit, joe, hicat). Row discipline (yegor256): ≤5 per line, uniform height, grouped by meaning. Replace OWNER/REPO/PACKAGE:
 
 | Badge | Snippet |
 |---|---|
@@ -119,87 +112,30 @@ The corpus's clearest quality signal. Pick the ones that fit the project:
 | Discord | `[![Discord](https://img.shields.io/discord/SERVERID)](https://discord.gg/INVITE)` |
 | Matrix | `[![Matrix](https://img.shields.io/matrix/ROOM:server.svg)](https://matrix.to/#/#ROOM:server)` |
 
-## Install mechanics
+## Assets
 
-- Branch by intent, never one generic paragraph: end-user download vs dev build; local vs global (with a why sentence, htmlhint); deploy persona (Docker compose / bare Node / hypervisor script — mafl). Trivial OS differences go in one commented block (`# macOS and Linux, Homebrew`, `# OR for Windows users` — updo, GTruf, ft_transcendence); real prerequisite differences get separate collapsed blocks (Sameko).
-- Declare the default: "### Swift Package Manager (Recommended)" (SDVersion); prefer a zero-install first path (`npx`, `go run ...@latest`, one-click deploy, Colab badge) when the ecosystem has one.
-- Every path ends in the same verify command (`ogma --help`) or verbatim expected success output (voltagent's banner); GUI install ends with a visible proof step.
-- Download tables link `/releases/latest/download/FILE`, never a versioned release (sniffnet); state "only download from these places" for binaries; pre-empt OS friction (SmartScreen click path + VirusTotal link) under the buttons.
-- Requirements table maps each dependency to its install command; state minimum versions with the reason (revup: "git 2.45+... flags only present in newer versions"); bold the disqualifiers ("**Windows isn't supported**").
+Hero = the product doing its main job; script CLI GIFs with `vhs` so they regenerate. Pair media with its reproducible step: claim → command → GIF. Dark-mode logos (`#gh-dark-mode-only` or `<picture>`). One inputs→outputs diagram beats a feature essay (nerd-fonts' Sankey; Mermaid renders natively). Alt text matches content; captions one line. Assets in-repo or sibling `ORG.github.io`; never imgur/Dropbox/Drive (observed rot vectors); pin community badges by jsDelivr commit SHA. Sanitize screenshots: no emails, usernames, real personal domains, tokens. No tracking pixels, spaces in filenames, or base64-embedded SVGs; no whole-README raw HTML (unmaintainable raw files, broken outlines); heading hierarchy: one H1 max, real sections at H2.
 
-## Screenshots and assets
+## Anti-pattern registry (all observed, all named)
 
-- The hero shot shows the app doing its main job; a 5-second GIF beats a paragraph. For CLIs script it with `vhs` so it regenerates when the tool changes.
-- Pair media with its reproducible step: claim → command → GIF (revup's tutorial cadence). Gallery images should link the code/notebook that produced them (notecharts).
-- Ship dark-mode logos: `<picture>` with a `prefers-color-scheme: dark` source (PostHog) or `#gh-dark-mode-only` fragments (amplication).
-- One diagram that shows what-goes-in-what-comes-out beats a feature essay (nerd-fonts' Sankey; Mermaid renders natively on GitHub).
-- Up to 6 screenshots; a 3-column markdown table keeps them tidy (Invidious); order them as the task flow, not an arbitrary gallery (iharsh234's Landing→Form→Charts).
-- Alt text on every image, matching content (a mismatched alt exposes copy-paste); one-line caption under the hero.
-- Reference only images that exist; verify with `search_files` or the contents API. No good image yet? `<!-- TODO: add a screenshot at docs/screenshot-main.png -->` in the draft, never an invented path — and never ship the TODO.
-- Assets live in-repo or in the sibling `ORG.github.io` repo (hotlink from `raw.githubusercontent.com` after verifying 200). Never imgur/Dropbox/Google Drive — all observed rot vectors. No tracking pixels. No spaces in filenames. No base64-embedded SVGs.
-- Sanitize screenshots: no emails, usernames, real personal domains, tokens, or keys visible.
-
-## Social proof
-
-Include only what's true, ranked by corpus frequency:
-
-- Website link: first quick link when a site exists
-- Chat channel (Matrix, Discord, IRC): under Community
-- Forum or GitHub Discussions
-- Contributing guide: one line plus a link to CONTRIBUTING.md
-- Sponsors and donations: established projects only, placed below all content, asked once — the corpus's community tail is its uniformly weakest zone (repeated star-begging, blank sponsor slots, author-economy blocks). Never above the fold, never before Features.
-- Live demo link or public instance: first-class proof, badge it if you have it
-- Translation switcher row when real translations exist; wrong locale flags are worse than none
-- Acknowledgements: one line crediting what inspired the project; "Prior art" naming inspirations + numbered differences when relevant (spark-plugin)
-- Contributors: a link to /graphs/contributors or a contrib.rocks row; avatar walls only at project scale (choo's 120-line OpenCollective wall is pad)
-- Skip stars, forks, issues, share-intent badges: the GitHub UI shows them, new repos read as needy. "How to cite"/DOI blocks are for academic tools only.
-
-## Star History footer
-
-`[![Star History Chart](https://api.star-history.com/svg?repos=OWNER/REPO&type=Date)](https://star-history.com/#OWNER/REPO&Date)`
-
-House style (only 3% of exemplars run it): footer only, never a "Stargazers" content section, deferred for zero-star repos.
+**Trust**: badge hrefing the badge image (JurisMercatus); self-asserted badges; hardcoded coverage fraud (create-go-app 88%); lit dead infra; roadmap features listed as shipped (supabase-plus); star-asks above the fold (PlexRipper, node-chat — always bottom-quartile files); repeated star-begging and blank sponsor slots (the corpus's community tail is its uniformly weakest zone); avatar/sponsor walls at small scale; typing/stats cards in a project README; unexplained monetization.
+**Attention**: raw link-definition tables leaking before the pitch (dowjones, zenml); doctoc TOC as line 1 (github-changelog-generator); figlet ASCII walls (lterm); course-assignment boilerplate — one template family dominates the bottom quartile (ma-shamshiri ×3); TOC in a sub-150-line README; empty section left after its content moved out; screenshots with no text (invisible to search and screen readers); 562-line inlined manuals (QuickSwitch).
+**Structure**: all-H1 files and decorated-heading walls (both empty GitHub's outline); template sections kept after the genre says drop them; versioned download URLs that rot on release.
+**Runnable**: multi-command fences; GIF-only instructions; snippets that don't run.
 
 ## Procedure
 
-1. Gather facts: what the app does, archetype/genre, target platforms, install methods, license, chat and forum links, docs URL, CI workflow filename. `read_file`, `search_files`, `terminal`, or the GitHub API.
-2. Inventory assets: logo, screenshots, GIFs. Verify every path you plan to reference.
-3. Draft from `templates/README-template.md`; pull the archetype's moves from `references/archetypes.md`; delete what doesn't apply.
-4. De-verbose pass: apply the depth rule, then the writing rules. Every cut fact keeps a home, inline or linked.
-5. Honesty pass: limitations, comparison honesty, verify-after-install, quantified claims — pick from Honesty sells.
-6. Verify against the checklist. Confirm every image path exists, then link-check with `scripts/link_check.sh`. Every URL must resolve. Interpret before editing: 404 = dead, relink or drop — for a moved GitHub repo `gh api repos/OWNER/NAME` follows the rename redirect and returns the live `full_name`; 403 on bot-blocking hosts (ko-fi, reddit) = confirm the target via search before dropping; never construct a URL from a plain-text mention — keep it plain text unless verified.
+1. **Facts**: purpose, genre/archetype, platforms, install paths, license, chat/docs links, CI workflow filenames, release asset names. `read_file`/`search_files`/`terminal`/GitHub API — never invent any of it.
+2. **Assets**: inventory logos/screenshots/GIFs; verify every path you will reference; badge-infra death check; screenshot privacy scan.
+3. **Assemble**: Law-2 first screen, then the parts table in Law-3 order, depth gate per section, archetype playbook open.
+4. **Passes, in order**: evidence (every claim carries its receipt) → disclosure (depth gate) → runnable (execute every fence) → voice (Law 5) → honesty (pick the artifact that fits).
+5. **Verify**: checklist, then `scripts/link_check.sh` — every URL resolves. Interpret before editing: 404 = dead, relink or drop (`gh api repos/OWNER/NAME` follows rename redirects); 403 on bot-blockers (ko-fi, reddit) ≠ dead, confirm via search; never construct a URL from a plain-text mention.
 
-## Pitfalls
+## Checklist (mirrors the laws)
 
-- Invented image paths and badge URLs (badges embed owner, repo, workflow names; read the real ones)
-- Badge rot: keeping Travis/Coveralls/gitter lit after the infra died
-- Profile-README toys in a project README: typing SVGs, stats cards, star/follow/share badges
-- Hotlinking community badges unversioned: pin via jsdelivr commit SHA (`cdn.jsdelivr.net/gh/OWNER/REPO@<sha>/...`)
-- Badge walls: Monkeytype runs 21, Vaultwarden 17; established projects get away with it, new ones read as insecure
-- Heading-hierarchy abuse: one H1 max, real sections at H2 (all-H1 and decorated-H3-everything both empty GitHub's outline); fix anchors after renaming anything in a TOC
-- Keeping a TOC in a sub-150-line README, or shipping an empty section when its content moved out
-- Cutting detail without leaving the link
-- "Features" that are implementation details, or screenshots with no text (invisible to search and screen readers)
-- Advertising unshipped capability: "Coming soon" install paths, features on a roadmap listed among shipped ones
-- Snippets that don't run: verify commands and copy-paste blocks compile before shipping (a stale example is a bug)
-- Monetization above content; repeated star-asks; blank sponsor placeholder images
-- Whole-README raw HTML or base64 decoration: unmaintainable raw files, broken outlines
-
-## Verification checklist
-
-- [ ] Logo or banner visible without scrolling (or TODO marker if none exists — never shipped)
-- [ ] Pitch is one sentence, jargon-free, quantified where a number exists
-- [ ] 6 or fewer badges, all externally falsifiable, each linking its measurement; CI workflow filename verified against `.github/workflows/`; no dead-infrastructure badges (Travis/Coveralls/gitter/LGTM)
-- [ ] Hero screenshot or GIF shows real usage and maps to a real step (or TODO marker; live demo link if one exists)
-- [ ] Library/CLI: copy-paste usage snippet within the first screen; dual-module variants where relevant
-- [ ] 5-10 feature bullets, one line each, benefit-phrased (or omitted for tiny tools)
-- [ ] Install is copy-paste, branched by intent, default marked, ends in a verify command or shown success output; downloads use `/releases/latest/download/…`
-- [ ] Every teaching command shows its expected output (stdout paste, `// =>`, or "should output X")
-- [ ] Total under 200 lines for apps (hard cap 250); libraries longer only while every section passes the depth rule
-- [ ] One honesty artifact present (Limitations / "not for you if" / status badge / benchmark conditions)
-- [ ] Every image path exists in the repo; `scripts/link_check.sh` reports every URL resolving; no imgur/Dropbox hosts, no tracking pixels
-- [ ] Every cut fact has a linked home; no empty sections; every TOC anchor resolves
-- [ ] No docs/ folder created to park a single slightly-over section (a `<details>` block is the other escape hatch)
-- [ ] Social proof all true, monetization below all content and asked once
-- [ ] Star History chart at the bottom (or deferred for zero-star repos)
-- [ ] No personal data or plaintext personal emails in screenshots or text
+- [ ] **L1** ≥1 honesty artifact; every number sourceable; benchmarks carry conditions; every teaching command shows expected output; no unquantified superlative; no unshipped capability advertised
+- [ ] **L2** logo → pitch → ≤6 true badges → proof visual → quick links above the fold (TODO markers only in drafts)
+- [ ] **L3** genre picked and served consistently; first section matches the genre; contributing before license; license last; nothing inlined that Law 3 says to link; app ≤250 lines; every cut fact has a home; TOC anchors resolve
+- [ ] **L4** every fence atomic and actually executed; diff fences for config edits; CI workflow filename verified; `/releases/latest/download/…` links; gotcha callouts at bite points
+- [ ] **L5** slop list clean; voice only in Philosophy/FAQ/pronunciation slots; sentence-case headings, no emoji in headings, one H1
+- [ ] **House** every image path exists; `scripts/link_check.sh` green; no imgur/Drive hosts or tracking pixels; no personal data or plaintext personal emails; monetization below all content, asked once; badge row ≤6 and uniform
