@@ -1,0 +1,359 @@
+{
+ "per_readme": [
+  {
+   "file": "ArmynC__ArminC-AutoExec",
+   "archetype": "config/dotfiles",
+   "skeleton": "Installation, Updating, Features, Symbols, Binds, Wiki, Contributing, Credits, Support, Sponsor, License",
+   "strengths": [
+    "Audience-aware maintenance: dedicated Updating section branches on user state — 'You have edited the config based on your preference' vs 'You haven't edited the config' — two update paths, rare and practical.",
+    "GitHub alert blocks for risk info: [!IMPORTANT] flags the breaking scancode bind change, [!NOTE] flags the 1080p crosshair caveat, both placed directly under install steps.",
+    "Feature table uses a three-level scale (check / wavy-dash / cross) vs 'Other Configs' — gradation reads more honest than a binary checklist.",
+    "Centered SVG logo + italic tagline ('A high-quality Counter-Strike 2 config built for gamers') + pipe-separated pill nav = complete first screen."
+   ],
+   "weaknesses": [
+    "'Symbols' section is a cryptic ASCII legend meaningful only after reading the config format; belongs in the wiki.",
+    "Comparison table is self-graded against a strawman opponent — no verifiable claim behind 'No misconfigured commands'."
+   ],
+   "reusable": [
+    "Branch upgrade instructions on 'did the user customize?' state instead of one generic path.",
+    "Use GitHub alert syntax ([!IMPORTANT]/[!NOTE]) for breaking changes and caveats adjacent to the affected step.",
+    "Graduated comparison marks beat yes/no feature matrices for self-vs-alternatives."
+   ]
+  },
+  {
+   "file": "FileShot__FileShotZKE",
+   "archetype": "library/sdk",
+   "skeleton": "How the Zero-Knowledge Model Works, Security Details, Quick Start, API Reference, Encryption Pipeline, File Structure, Browser Support, Key Security Properties, Live Implementation, Security Policy, Testing, License",
+   "strengths": [
+    "Trust via mechanism, not promise: 'The server is architecturally incapable of decrypting the file even under compulsion' — argues capability from design (URL fragment never sent).",
+    "Security parameters table (cipher, KDF with memory/iteration/parallelism values, salt/IV sizes) plus ASCII wire-format diagram '[0x02][salt32][IV12][ciphertext+auth tag]' — auditable without reading code.",
+    "Two-tier Quick Start: zero-code demo ('Open demo.html... No server involved. Works fully offline.') before embed snippet — try-path precedes adopt-path.",
+    "Backward compat stated at point of use: legacy PBKDF2 files 'fully decryptable — the format version byte... selects the correct KDF automatically'."
+   ],
+   "weaknesses": [
+    "Live Implementation section embeds the SaaS pricing table (Free/Lite/Pro/Creator) — marketing inside a library README dilutes the technical document."
+   ],
+   "reusable": [
+    "For security-critical code: parameter table + byte-level format diagram instead of prose assurances; link an audit page.",
+    "Quick Start in two tiers: run-without-code demo first, then minimal embed snippet."
+   ]
+  },
+  {
+   "file": "JoyHak__MarkdownToBBCode",
+   "archetype": "desktop-app",
+   "skeleton": "Markdown, Blocks, GitHub links and references, Command line",
+   "strengths": [
+    "Dogfooding reference: the syntax tables are written in the very Markdown syntax the converter handles — the README demonstrates its subject while documenting it.",
+    "Feature block: one-line capability bullets each linking to an in-page anchor ('Support for any type of list (ordered, unordered...)') — feature list doubles as ToC.",
+    "Collapsible <details> hides the PowerShell auto-completion setup while keeping CLI parameter/switch tables visible."
+   ],
+   "weaknesses": [
+    "No title, no logo, and no download/install instructions anywhere — first screen opens with an anecdote; obtaining the binary is left to the Releases page.",
+    "Tables styled with LaTeX color macros are unreadable in raw source and renderer-fragile.",
+    "Long reference doc with no ToC; anchors via raw <a name=...> instead of heading slugs."
+   ],
+   "reusable": [
+    "When the tool's subject is a format/markup, write the docs in that format so every example is also a test.",
+    "Keep each feature bullet one line and hyperlink it to the detailed section."
+   ]
+  },
+  {
+   "file": "NSRare__NSGIF",
+   "archetype": "library/sdk",
+   "skeleton": "How it works, Add to your project, Practical use, Demo, Todo, License",
+   "strengths": [
+    "Pain-first hook with voice: 'Sometimes we need to deal with GIFs in Cocoa. This can really be a pain in the ass (believe me). And here comes our hero' — states the trigger moment before any API.",
+    "Progressive API disclosure: convenience method first ('automatically setting the best frame count'), then 'If you want some more flexibility you can use:' with the tunable variant.",
+    "Parameter explanations as an aligned plain-text block (frameCount/delayTime/loopCount) — scannable in one glance."
+   ],
+   "weaknesses": [
+    "Broken license link ('http://http//opensource.org...') and all images hosted on personal Dropbox with dl=0 query URLs — bit-rot in the making.",
+    "'Todo' checklist with checked boxes is a stale roadmap presented as current content; 'How it works' is one image plus 'That's it really.'"
+   ],
+   "reusable": [
+    "Show the zero-config convenience API first, the configurable API second, with the sentence 'if you want more flexibility'.",
+    "Host README assets in-repo; never on personal cloud drives."
+   ]
+  },
+  {
+   "file": "Stack-in-a-box__triumphmayflowerclub.com",
+   "archetype": "web-app-service",
+   "skeleton": "Table of contents, Links, Versions, Roadmap, Development guide, Deployment, Contact, Copyright",
+   "strengths": [
+    "Deployment topology in one block: '🐥 Canary / 🧪 Staging / 🌐 Production' plus '☠ Legacy' — environment URLs with emoji roles at the top.",
+    "Versioning policy as decision rules: Major = 'fundamental technology used has changed', Minor = 'newsworthy feature update', Patch = 'everything else, including... fixing typos' — each bump type one bullet.",
+    "Explicit dual-audience contract justifying verbosity: 'if you're already a developer, some of these instructions may seem a little overly-verbose, so you can probably skip' — reader knows permission to skim.",
+    "Constraint honesty: budget hosting explained as the reason for static-site architecture, framed as 'a personal engineering challenge to see how far I can push the limits'."
+   ],
+   "weaknesses": [
+    "Development guide is single-platform (Windows+WSL) and ~250 numbered steps deep — no macOS/Linux path, only an invitation to 'submit a pull request yourself'.",
+    "Deployment encodes a risky manual WinSCP dance with acknowledged non-atomicity ('delete index.html and rename updating.html') — canonical-looking but fragile."
+   ],
+   "reusable": [
+    "Canary/staging/production URL block with status badges near the top.",
+    "State the versioning scheme in one bullet per bump type, phrased as 'X bumps when Y'.",
+    "Declare the assumed reader and give experts explicit permission to skip beginner steps."
+   ]
+  },
+  {
+   "file": "amplication__amplication",
+   "archetype": "web-app-service",
+   "skeleton": "Introduction, Usage, Development, Resources, Contributing, Contributors, License",
+   "strengths": [
+    "Theme-aware branding: separate light/dark logos behind #gh-light-mode-only / #gh-dark-mode-only anchors.",
+    "Strict depth link-out: hosted product gets one sentence plus app link; tutorials and features screenshots parked in <details>; full docs live on the docs site — README keeps only the local-dev runbook.",
+    "Resources pattern labels intent per link: 'Docs for comprehensive documentation. Discord for support and discussions. Blog for guides and technical comparisons.'",
+    "Open-core licensing stated exactly: 'The only exception are the components under the ee (enterprise edition) directory' — names the directory, no ambiguity."
+   ],
+   "weaknesses": [
+    "Feature 'section' is six screenshots with no text — invisible to search and screen readers.",
+    "Hard-coded contributor avatar wall (~57 <img> tags) bloated the HTML block."
+   ],
+   "reusable": [
+    "Theme-swapped logo via GitHub's dark/light mode-only fragment links.",
+    "Resource links phrased '[Name] for [purpose]' instead of bare link lists.",
+    "Disclose open-core boundaries by naming the licensed directory."
+   ]
+  },
+  {
+   "file": "chroline__well_app",
+   "archetype": "mobile-app",
+   "skeleton": "Project philosophy, Tech stack, Contributing, Spread the word!, License",
+   "strengths": [
+    "Availability-first screen with honest per-platform status: 'iOS/macOS: Search for... Web: Visit... Install as a PWA... Android: coming soon 👀' — no false platform parity.",
+    "Quick-link badges carry UTM parameters (utm_source=GitHub&utm_medium=readme) — README treated as a measurable traffic source.",
+    "Tone matches product domain end to end: philosophy blockquote states the 5 daily tasks concretely; closing 'you are great, you are enough' footer fits a mental-health app."
+   ],
+   "weaknesses": [
+    "Open-source Flutter app with zero build/setup/run instructions — the contributing path is only two wiki links.",
+    "Document hierarchy inverted: H1 used for section headings ('# 🧐 Project philosophy'), project name never appears as H1."
+   ],
+   "reusable": [
+    "First-screen availability matrix per platform, including an explicit 'coming soon' instead of silence.",
+    "UTM-tag outbound README links to measure README-attributed traffic."
+   ]
+  },
+  {
+   "file": "dowjones__react-dropdown-tree-select",
+   "archetype": "library/sdk",
+   "skeleton": "React Dropdown Tree Select, Table of Contents, Screenshot, Demo, Install, Usage, Props, Styling and Customization, Keyboard navigation, Performance, FAQ, License",
+   "strengths": [
+    "Truthful badges: gzip size badge (img.badgesize.io), test coverage, download count, TS-types, contributor count — falsifiable engineering metrics, not decorative.",
+    "Demo-before-install: four live demo links segmented by flavor (vanilla / Bootstrap / Material / single-select) under an animated GIF — evaluate before installing.",
+    "Props reference discipline: one H3 per prop, 'Type: x' line, behavior sentence, copy-paste example; the ToC doubles as a complete API index.",
+    "Pitfall handled with version precision: 'NPM (version 4-6) doesn't install peer dependencies automatically... If using Npm 7.X.X version, peer dependencies will be installed automatically.'"
+   ],
+   "weaknesses": [
+    "Ten badges stacked above the pitch line push the actual sentence below the fold.",
+    "Everything inline including performance internals (virtualization, debouncing) — only FAQ/HOC docs are linked out; could trim further."
+   ],
+   "reusable": [
+    "Prefer falsifiable badges (bundle size, coverage, downloads) over vanity badges.",
+    "Option/prop docs: per-item heading + type line + minimal example, indexed by the ToC.",
+    "Lead with a demo matrix — one hosted demo per major configuration."
+   ]
+  },
+  {
+   "file": "feberts__python-game-server",
+   "archetype": "framework",
+   "skeleton": "Features, Use cases, Quick start, Implementing clients, Adding new games, Operating the server, About this project, Contributing, License",
+   "strengths": [
+    "'Use cases' section right after features names the fit scenarios ('board or card games', 'Programming courses where students implement clients') — helps fit-decision before adoption effort.",
+    "Zero-install quick start: '1. Start the server... 2. Then run two clients... The only requirement is a regular Python installation.' — two-step try.",
+    "Limitations stated in bold: 'The server is not suitable for real-time games due to the framework's architecture.' — negative capability, one sentence.",
+    "Static OS badge 'Linux | Win | Mac' instead of claiming per-OS CI — badge honesty matches actual test coverage."
+   ],
+   "weaknesses": [
+    "No install/dependencies section; quick start silently assumes you cloned the repo and knows the file paths.",
+    "Full API reference lives in the wiki — good link-out, but the in-README API surface is just a 4-bullet list."
+   ],
+   "reusable": [
+    "One-line explicit 'not suitable for X' limitation statement.",
+    "When the runtime needs no install, make the quick start literally two run commands."
+   ]
+  },
+  {
+   "file": "haesleinhuepf__bia-bob",
+   "archetype": "desktop-app",
+   "skeleton": "Installation, User guide, Development, License, Acknowledgements, Citation",
+   "strengths": [
+    "Multi-platform install as a labeled matrix: 'Windows: / macOS: / Linux:' official installer links each, then a second route 'or type the following into a command line:' per-OS one-liners — two acquisition paths x three platforms, fully enumerated.",
+    "GUI-app launch stated both ways: 'Just type bia-bob on the command line (or double-click the icon).'",
+    "Citation section with full Springer chapter reference, DOI link and 'Cite this repository' button — research-tool norm executed.",
+    "Acknowledgements cite specific grant numbers (R01GM140373, R01EY033510...) — funding truthfulness."
+   ],
+   "weaknesses": [
+    "All three 'latest version for Windows/macOS/Linux' links point to the same /releases/latest URL — platform-labeled links without platform-specific artifacts."
+   ],
+   "reusable": [
+    "Install as platform x method matrix, even when cells share one asset — labels beat prose.",
+    "Include a Citation block (DOI + Cite-this-repo) for research-adjacent tools."
+   ]
+  },
+  {
+   "file": "ivanperez-keera__Yampa",
+   "archetype": "framework",
+   "skeleton": "Features, Table of Contents, Installation, Examples, Related projects, Documentation, Contributions, History",
+   "strengths": [
+    "Claim-then-evidence structure: 'Has been industry tested' in Features pays off later in 'Use in industry' with shipped App Store / Play Store titles and screencast GIFs.",
+    "Same 5-line example shown in all three supported styles (arrow syntax, applicative, combinator) with 'All three are equivalent, and it's a matter of which one you like best' — meets readers at their style.",
+    "Honest pedagogical loop: trivial example is run to real output ('1.0 1.0 1.0...') and the README explains why the boring output is correct.",
+    "Contribution triage rules stated: 'If you are unsure about whether your submission should be filed as an issue or as a discussion, file it as a discussion'; 'do not just send a PR unless there is an issue' — with reasoning, not just prohibition.",
+    "Per-section '(Back to top)' superscript links and a versioning model defined as <PUB>.<MAJOR>.<MINOR>(.<PATCH>)? with per-position semantics."
+   ],
+   "weaknesses": [
+    "Travis CI badge still rendered (service is defunct) — stale badge.",
+    "~530 lines: 16-paper publication list and trademark legal dump belong in linked docs, not the README."
+   ],
+   "reusable": [
+    "Make feature claims cross-link to an evidence section (industry use, showcases).",
+    "Show one hello-world in every supported style dialect side by side.",
+    "State a filing-triage rule: what goes to discussions vs issues vs PRs, with a default when unsure."
+   ]
+  },
+  {
+   "file": "ma-shamshiri__Pacman-Game",
+   "archetype": "other",
+   "skeleton": "Table of Contents, About The Project, Overview, Project Files Description, Getting Started, Scenario 1: Depth First Search, Scenario 2: Breadth First Search, Scenario 3: Uniform Cost Search, Scenario 4: A* search, Scenario 5: Finding All Corners, References, Credits",
+   "strengths": [
+    "Uniform per-scenario template repeated 8x: what was implemented -> exact runnable command ('$ python pacman.py -l mediumMaze -p SearchAgent -a fn=bfs') -> animated GIF proof — claim, reproduce, watch.",
+    "Collapsible <details open> ToC as an ordered <ol> with anchor links and emoji markers — expandable nav.",
+    "File inventory split into core vs supporting files, each with a one-line purpose ('search.py - Where all of the search algorithms reside')."
+   ],
+   "weaknesses": [
+    "Decorative divider images (rainbow.png) hot-linked from another repo — fragile and content-free.",
+    "Repetitive filler: 'The Pacman will quickly find a solution via running the following command(s)' appears 8 times verbatim.",
+    "No prerequisites/setup section — Python dependency left implicit."
+   ],
+   "reusable": [
+    "Feature/scenario template: one implementation claim + the exact command + a visual proof, applied uniformly.",
+    "Split file inventory into core vs supporting with one-line roles."
+   ]
+  },
+  {
+   "file": "priyavrat-misra__xrays-and-gradcam",
+   "archetype": "data-science-ml",
+   "skeleton": "Contents, Introduction, Overview, Steps, Results, Usage, Conclusions, References",
+   "strengths": [
+    "Paper-shaped README: Introduction cites motivating radiology studies with numbered [1][2] citations resolving to a References section — grounded motivation, not vibes.",
+    "Steps section is a navigable pipeline index: each step links the actual notebook/script, even line ranges ('./utils.py#L83-L151') — README as executable table of contents.",
+    "Results: per-class metric tables per model plus a 'TL;DR' row with total test accuracy; hyper-parameters tabulated; the inference CLI's --help output pasted verbatim.",
+    "Conclusions state transferable findings ('Increase in model's parameter count doesn't necessarily achieve better results')."
+   ],
+   "weaknesses": [
+    "Nearly the entire README wrapped in blockquote '>' — a formatting crutch that hurts raw readability and renders heavy.",
+    "Citation error: ResNet-18 reference [5] links to arxiv 1409.1556 (the VGG paper) — copy-paste citation bug; dataset/models on a personal Google Drive link."
+   ],
+   "reusable": [
+    "Numbered citations for empirical/motivating claims, with a References section at the bottom.",
+    "Link each pipeline step to its source file (line ranges welcome) so the README doubles as a repo map.",
+    "Add a 'TL;DR' summary row inside results tables."
+   ]
+  },
+  {
+   "file": "serpro69__kotlin-faker",
+   "archetype": "library/sdk",
+   "skeleton": "ToC, About, Prerequisites, Installation, Usage, CLI, Test, Build and Deploy, Contributing, Thanks, License",
+   "strengths": [
+    "Humor that carries the value prop: 'All produced data is fake and generated... poorly. The data is completely made up, but the problems that it tries to solve are real' — memorable and exactly on-message.",
+    "Breaking-change alert at the decision point: GitHub [!WARNING] 'kotlin-faker 2.0 is coming... means breaking changes. More details... in #220' placed inside Installation.",
+    "Install per build tool (Gradle snippet, Maven snippet) plus separate snapshot-repo config; deep docs explicitly linked out ('Full documentation... available at serpro69.github.io/kotlin-faker/') with a 2-line in-README usage taste.",
+    "Auto-generated ToC between toc marker comments — regeneration-safe by tooling."
+   ],
+   "weaknesses": [
+    "Audience bleed: 'Build and Deploy' + 'Bumping versions' (~40 lines of maintainer release ceremony) sit in a consumer README.",
+    "Usage is a 2-line stub — most of the library's breadth lives behind a wiki link; nearly zero inlined depth."
+   ],
+   "reusable": [
+    "Put breaking-change warnings with issue links directly in the install/get-started region.",
+    "Separate maintainer operations from contributor docs; keep release ceremony out of the consumer README.",
+    "Toc marker comments enable auto-generated, diff-stable tables of contents."
+   ]
+  },
+  {
+   "file": "sourcerer-io__sourcerer-app",
+   "archetype": "web-app-service",
+   "skeleton": "Features, Get started, Showcase, Requirements, Usage, Internals, FAQ, Contributing, Build, License, Links",
+   "strengths": [
+    "Internals trust pattern: 'The app looks at repos locally... sends stats to sourcerer.io. The best way to verify is to look at the code' + names the exact .proto file describing the client-server protocol — verification path instead of blind trust.",
+    "Absolute privacy claim in bold: 'does NOT upload source code anywhere, and it NEVER will.'",
+    "FAQ answers the two adoption-blocking questions first: private repos handling and why GitHub permissions are needed.",
+    "Requirements split by route: 'Web browser' OR 'Linux or macOS or Windows + Java 8+ + Bash' — multi-platform truth in five lines."
+   ],
+   "weaknesses": [
+    "Self-serving 'fame' badge widget row pasted inside Contributing — promotional instrumentation.",
+    "Roadmap items in future tense ('Engineers to follow and learn from') mixed into the Features list — shipped vs promised blur."
+   ],
+   "reusable": [
+    "Internals section: state the data flow and point to the protocol/schema file skeptics can audit.",
+    "Seed the FAQ with the privacy/permission objections that block adoption."
+   ]
+  },
+  {
+   "file": "teles__array-mixer",
+   "archetype": "library/sdk",
+   "skeleton": "Table of contents, What's new in v1, Documentation, Installation, Playground, Quick start, API, Examples, TypeScript support, Contributing, License, Special thanks",
+   "strengths": [
+    "Migration as narrative: 'What's new in v1' shows before/after code side by side, then 'Why the change:' bullets justifying each removal ('No mini-DSL — sequences are plain data, no string parsing').",
+    "Quick start visualizes the abstract transform: result rendered as a strip of inline SVG chips showing 2-photos-1-ad interleaving — the data shape literally visible.",
+    "Ten numbered examples framed as business moments, not API shapes: 'In a group of 8 related links, reserve positions 5-6 for sponsored', 'Display a list of songs with hits sprinkled in'.",
+    "Options table Option|Default|Description with edge semantics enumerated exhaustively (fill repeat cycles from start, skip removes the group, stop ends the result) plus the exact runtime error list."
+   ],
+   "weaknesses": [
+    "Hand-positioned SVG chip strips use deprecated align attributes (incl. align='auto' typo) — fragile markup trick.",
+    "Special thanks sits after License, outside the conventional order."
+   ],
+   "reusable": [
+    "For breaking major versions: old-vs-new code diff + 'Why the change' bullets near the top.",
+    "Name examples by the outcome moment ('1 ad per 7 photos'), keep the snippet under 3 lines.",
+    "Options table must state defaults and out-of-input/edge behavior per option."
+   ]
+  },
+  {
+   "file": "xnbox__DeepfakeHTTP",
+   "archetype": "cli-tool",
+   "skeleton": "Get started, Usage, Usage Examples, Prerequisites, How does it work?, Features, LICENSE, APPENDIX A. Command line options, APPENDIX B. Optional headers",
+   "strengths": [
+    "Jobs-to-be-done before features: 'What are people using it for?' — 'Creating the product PoC or demo before even starting out with the backend', 'Hiding critical enterprise infrastructure behind a simple static facade' — trigger moments for an abstract tool.",
+    "Get started fully self-contained: paste-ready dump.txt content, one java -jar command, clickable localhost URL, response screenshot, 'That's it!'",
+    "Layered disclosure ladder: two visible usage examples, then stacked 'more examples...' / 'even more examples...' details blocks, then 'If you still need examples make sure to check out the cheatsheet' — three depths.",
+    "Anti-requirements lead the feature list: 'no dependencies / no installation / no configs / single-file executable'; 'How does it work?' is 4 numbered steps ending 'That's all.'",
+    "Appendix A gives per-flag tables with See-Also cross-links per option — man-page completeness kept out of the body."
+   ],
+   "weaknesses": [
+    "README almost entirely raw HTML (h2/table/details, nbsp padding) — unmaintainable source; appendices exceed 700 lines.",
+    "Feature checklist balloons to ~35 items; the long tail dilutes the 6 that matter."
+   ],
+   "reusable": [
+    "For tools whose value is abstract: a 'what people use it for' trigger-moment list before any feature list.",
+    "Disclosure ladder: always-visible minimal example, then nested details, then linked cheatsheet file.",
+    "Full flag/option reference as appendix with per-item See-Also links; body keeps a single usage screen."
+   ]
+  }
+ ],
+ "cluster_patterns": [
+  "First-screen formula in 8+ files: centered logo/visual + one-line pitch + badge row + pill-nav or ToC, then a demo visual (ArmynC, amplication, kotlin-faker, array-mixer, well_app, DeepfakeHTTP, Pacman, NSGIF).",
+  "Depth is linked out, inlined only one working example deep: full docs on wiki/docs sites, README keeps quickstart + minimal usage (kotlin-faker, amplication, bia-bob, python-game-server, react-dropdown, Yampa, DeepfakeHTTP, sourcerer).",
+  "details blocks as progressive-disclosure tool: secondary content collapsed while the core screen stays short (amplication tutorials, DeepfakeHTTP examples+features, JoyHak completion setup, Pacman open ToC).",
+  "Runnable-proof demos: GIF/screenshot bound to the exact command or step that reproduces it (Pacman 8x command+GIF, Yampa industry GIFs, NSGIF demo GIF, react-dropdown 4 live demos, FileShot offline demo, DeepfakeHTTP clickable URL).",
+  "Multi-platform install as labeled blocks/links, never prose: platform x method matrices (bia-bob 3 OS x 2 routes, kotlin-faker Gradle/Maven, Yampa apt/brew, array-mixer npm+CDN/UMD, react-dropdown npm/yarn/CDN, NSGIF manual/CocoaPods, well_app store availability).",
+  "Truthfulness devices beyond decorative badges: falsifiable metric badges (gzip size, coverage, downloads), explicit limitations, verifiable internals (react-dropdown, python-game-server not-suitable-for-real-time line, sourcerer NEVER-will claim + proto file, FileShot architecturally-incapable phrasing, triumphmayflower budget-hosting candor).",
+  "GitHub alert blocks / callouts for breaking changes and caveats placed at the affected step (ArmynC IMPORTANT scancode change, kotlin-faker WARNING v2.0, triumphmayflower WSL2 parenthetical, react-dropdown npm-version note).",
+  "Tables where items have attributes (options, props, security params, comparisons, per-model metrics); bullets for pitches/features — consistent across array-mixer, react-dropdown, FileShot, kotlin-faker, xrays, DeepfakeHTTP.",
+  "Contribution governance spelled out: filing-triage rules, prefilled issue templates, guide + code-of-conduct links (Yampa, amplication, well_app, sourcerer).",
+  "Voice as brand, domain-matched: pain-first blunt hook (NSGIF), self-aware fake-data joke (kotlin-faker), affirmation footer (well_app), personal-mission candor (triumphmayflower).",
+  "Example ladders from zero-config to fully-tuned (NSGIF optimal then custom, array-mixer 10 examples, react-dropdown simple to extra props, FileShot demo then embed)."
+ ],
+ "anti_patterns": [
+  "Stale/dead artifacts: defunct Travis badge (Yampa), broken license URL (NSGIF), citation with wrong arXiv ID (xrays) — dead links outlive their meaning.",
+  "Badge wall above the pitch: 7-10 badges push the first substantive sentence below the fold (react-dropdown, kotlin-faker).",
+  "Format crutches that wreck raw source: whole README in raw HTML (DeepfakeHTTP), entire text blockquoted (xrays), LaTeX-color tables (JoyHak), pre/code instead of fences (Pacman).",
+  "Externally hosted README assets that bit-rot: personal Dropbox (NSGIF), Google Drive dataset (xrays), third-party decorative divider repo (Pacman).",
+  "Roadmap/promises inside shipped-features lists (sourcerer) and self-graded strawman comparison tables (ArmynC).",
+  "Maintainer-only or promotional content in consumer READMEs: release-bump ceremony (kotlin-faker), pricing table (FileShot), fame-badge widgets (sourcerer), avatar-wall HTML (amplication).",
+  "Missing the one thing readers came for: no install/download path at all (JoyHak), no build instructions in an open-source app (well_app), no prerequisites (Pacman).",
+  "Platform-labeled links that all resolve to the same artifact URL (bia-bob latest-for-Windows/macOS/Linux all point to the same releases/latest).",
+  "Repetitive template filler verbatim across sections (Pacman's 'The Pacman will quickly find a solution' x8).",
+  "Screenshots-only feature sections with no text — invisible to search, accessibility, and raw markdown (amplication)."
+ ]
+}

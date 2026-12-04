@@ -34,23 +34,36 @@
 ![APP in use](docs/screenshot-main.png)
 *Caption: one line about what's happening.*
 
-<!-- Known gotcha every user hits (system dependency, unstable paths)? One line here:
-## Important notices
-
-- Brief one-line warning, details linked or in a <details> block below.
+<!-- Known gotcha every user hits (system dependency, unstable paths, unsigned
+binary)? GitHub alert callout at the step where it bites, not a bold-text note:
+> [!WARNING]
+> Brief one-line warning; details linked or in a <details> block below.
+Version wall on a major release: name the legacy branch in the same callout
+("v3 needs host >= 1.6; older hosts: see the legacy-1.5 branch").
 -->
 
 ## Features
 
 - Benefit-phrased, one line each
 - Works on Windows, macOS and Linux
-- (5-10 bullets max)
+- (5-10 bullets max; house shape: verb + **bold object**, or
+  **Bold name** - benefit clause; link each bullet to its docs section)
+
+<!-- Positioning, when competitors exist: generous-then-gap ("X is excellent
+at A, but...") or a "Not for you if..." disqualifier — the honest ❌ sells the
+✅ rows of any comparison table. -->
 
 ## Quick start
 
 ### Using it
 
 Grab the latest release for your OS from the [releases page](https://github.com/OWNER/REPO/releases/latest):
+
+<!-- Pin download rows to /releases/latest/download/FILE so links never rot
+     (sniffnet); add "Only download from these two places" for binaries; if
+     the binary is unsigned, pre-empt SmartScreen under the buttons:
+     > [!TIP] SmartScreen warning? Click More info, then Run anyway.
+     Store apps: App Store / Play badges as the primary CTA instead. -->
 
 - **Windows**: `APP-Setup-x64.exe` (or `winget install APP`)
 - **macOS**: `APP.dmg` (or `brew install --cask app`)
@@ -60,26 +73,54 @@ Grab the latest release for your OS from the [releases page](https://github.com/
 
 ```bash
 docker run -d --name app -p 8080:8080 ghcr.io/owner/app
+
+# Trivial OS differences go in ONE commented block, not duplicated sections:
+# macOS and Linux, Homebrew
+# brew install owner/app
+# OR for Windows users
+# winget install owner.app
+```
+
+Verify it works — every install path ends in the same check, or show the
+expected success output verbatim (sniffnet/ogma/voltagent pattern):
+
+```bash
+app --version
 ```
 
 Build from source and full configuration: see the [documentation](https://example.com/docs).
+The depth-link device for every other topic: ≤1 paragraph inline, then
+"→ See [docs](https://example.com/docs) for more details." (release-it).
 
 <!-- Library/CLI instead of an app: usage code is the demo. Snippet goes between
-Features and Quick start, one example per core capability, linted like code:
+Features and Quick start, linted like code. Caption + ONE command per teaching
+block (httpie); expected output as a trailing comment; config edits as ```diff
+fences with +/- lines (size-limit); dual ESM+CommonJS (or ObjC+Swift) variants
+where ecosystems fork:
 ```bash
 npm install app   # or pip install app
 ```
 ```js
 import { app } from 'app';
-app.run();
+app.run(); // => Hello from APP
 ```
 -->
 
 <!-- Secondary depth with nowhere to link (FAQ, alt install options, long tables):
 <details>
-<summary>More install options</summary>
+<summary>More install options (npm, pnpm, yarn, from source)</summary>
 
-Content here, never install or usage basics.
+Content here, never install or usage basics. Write the summary informative
+while collapsed; never hide H2 headings inside.
+
+</details>
+-->
+
+<!-- Optional, only if the docs expose those endpoints (PostHog/slate pattern):
+<details>
+<summary>Using APP with AI agents</summary>
+
+MCP server: `npx @owner/app-mcp` · machine-readable docs: /llms.txt
 
 </details>
 -->

@@ -1,0 +1,1504 @@
+[
+ {
+  "file": "Abblix__Oidc.Server.md",
+  "lines": 190,
+  "bytes": 17331,
+  "h2": [
+   "Table of Contents",
+   "🚀 About",
+   "⚡ Quickstart",
+   "📦 Packages",
+   "🎓 Certification",
+   "📚 Documentation",
+   "🤝 Feedback"
+  ],
+  "desc": "Project banner with informative badges. Clear project description, certification details with informative tables, and unicode icons. Detailed installation guide, links to comprehensive documentation and a getting started guide, and licensing information. Easy navigation with a table of contents for quick access to all sections."
+ },
+ {
+  "file": "AntonioFalcaoJr__EventualShop.md",
+  "lines": 1157,
+  "bytes": 85499,
+  "h2": [
+   ":bulb: About",
+   ":classical_building: The Solution Architecture",
+   ":mag_right: Research",
+   ":rocket: Performance",
+   ":computer: Running",
+   ":test_tube: Tests",
+   ":book: References",
+   ":toolbox: Tech Stack",
+   "Contributing",
+   "Versioning",
+   "Authors",
+   "License"
+  ],
+  "desc": "The project has a logo and well-defined sections such as: information about the project, the architectural solution, along with reference links such as articles, videos, and documentation. It explains how to run the project in different environments (development and production). It has documented load tests, it also describes which technologies are used, and it has diagrams for the archetype."
+ },
+ {
+  "file": "ArmynC__ArminC-AutoExec.md",
+  "lines": 138,
+  "bytes": 6532,
+  "h2": [
+   "Installation",
+   "Updating",
+   "Features",
+   "Symbols",
+   "Binds",
+   "Wiki",
+   "Contributing",
+   "Credits",
+   "Support",
+   "Sponsor",
+   "License"
+  ],
+  "desc": "Rich Markdown functions, modern layout, clear description, and compliance with the recommended community standards."
+ },
+ {
+  "file": "Bonevane__Bridge.md",
+  "lines": 215,
+  "bytes": 17696,
+  "h2": [],
+  "desc": "A shared palette for the project banner and architecture diagram. The problem is set out as three cards with the solution as a walkthrough. A security model table shows what's exposed in each state. Getting started covers both installing a release and building from source. Clear screenshots of both platforms alongside a roadmap checklist and acknowledgements with licenses."
+ },
+ {
+  "file": "CCOSTAN__Home-AssistantConfig.md",
+  "lines": 135,
+  "bytes": 35058,
+  "h2": [],
+  "desc": "Project Banner. Badges. Easy navigation."
+ },
+ {
+  "file": "CoffeeIsAllYouNeed__Invisible-Driver.md",
+  "lines": 284,
+  "bytes": 12066,
+  "h2": [
+   "Grateful:",
+   "Play Guide:",
+   "What are Brain Waves?",
+   "What is Brain-Computer Interface?",
+   "What is EEG?",
+   "Table of Contents:",
+   "Hardware:",
+   "Software:",
+   "Hardware connection steps:",
+   "Software connection steps:",
+   "Directory structure:",
+   "Pipeline:",
+   "Results:",
+   "References:",
+   "Wanna Chat?"
+  ],
+  "desc": "Simple project banner. Multiple badges. Organized sections. Well-documented project components (hardware & software) and diagrams."
+ },
+ {
+  "file": "Day8__re-frame.md",
+  "lines": 88,
+  "bytes": 4396,
+  "h2": [
+   "Derived Values, Flowing",
+   "Overview",
+   "Documentation",
+   "The Current Version",
+   "Getting Help",
+   "Licence"
+  ],
+  "desc": "Badges, logo, TOC, etc. Stands out by being a giant, well-written essay about the tech, how to use it, the philosophy behind it, and how it fits into the greater ecosystem."
+ },
+ {
+  "file": "EduardaSRBastos__my-essential-toolbox.md",
+  "lines": 89,
+  "bytes": 3628,
+  "h2": [
+   "Table of Contents",
+   "Included Tools",
+   "How to Use",
+   "Features",
+   "PageSpeed Insights Performance Score",
+   "Contributing",
+   "License"
+  ],
+  "desc": "Project screenshot and informative badges. Clear project description. TOC for easy navigation. Well-structured sections detailing included tools by category. Performance score with screenshots. Contribution guidelines and license information."
+ },
+ {
+  "file": "FileShot__FileShotZKE.md",
+  "lines": 222,
+  "bytes": 6562,
+  "h2": [
+   "How the Zero-Knowledge Model Works",
+   "Security Details",
+   "Quick Start",
+   "API Reference",
+   "Encryption Pipeline",
+   "File Structure",
+   "Browser Support",
+   "Key Security Properties",
+   "Live Implementation",
+   "Security Policy",
+   "Testing",
+   "License"
+  ],
+  "desc": "Well-structured security documentation. Clear API reference with code examples. Detailed how-it-works section covering key derivation, AES-256-GCM encryption, and upload pipeline. Browser support table and security policy."
+ },
+ {
+  "file": "GTruf__Driver-Drowsiness-Detector.md",
+  "lines": 178,
+  "bytes": 8735,
+  "h2": [
+   "Overview",
+   "Features",
+   "Dependencies",
+   "Try it out",
+   "Build",
+   "Limitations",
+   "Project screenshots and video snippets"
+  ],
+  "desc": "Beautiful project logo. Concise and clear project description. Exhaustive TOC. Feature list. Project screenshots and video snippets. Comprehensive informative sections. Useful links. Clear instructions for setting up and building the project. Presence of prepared releases."
+ },
+ {
+  "file": "Grigorij-Dudnik__Clean-Coder-AI.md",
+  "lines": 100,
+  "bytes": 4617,
+  "h2": [
+   "📊 Why Clean Coder?",
+   "✨ Key advantages:",
+   "🌟 Say thanks"
+  ],
+  "desc": "Crazy project trailer video. Beautiful logo, explanatory motion gifs. Nice badges, and schema describing the framework's principle of work. List of stargazers. Clear description of what project does."
+ },
+ {
+  "file": "GyulyVGC__sniffnet.md",
+  "lines": 202,
+  "bytes": 13135,
+  "h2": [
+   "_Support Sniffnet's development_ 💖",
+   "Download",
+   "Features",
+   "User manual",
+   "Troubleshooting",
+   "Acknowledgements",
+   "Stay in the loop"
+  ],
+  "desc": "Project banner, custom badges and horizontal rules, concise one-line description, informative screenshots, tabular download section with links, features bullet list, acknowledgements section, footer with social icons and links."
+ },
+ {
+  "file": "Hexworks__zircon.md",
+  "lines": 370,
+  "bytes": 16032,
+  "h2": [
+   "Table of Contents",
+   "What's new in 2.0",
+   "Getting Started",
+   "Features at a Glance",
+   "Modules and targets",
+   "Building and running the examples",
+   "Road Map",
+   "License",
+   "Credits",
+   "Thanks"
+  ],
+  "desc": "Dogfood in readme. Clear description of what the project does. Demo screenshot. TOC for easy navigation. Easy installation and setup sections with screenshots. Links for further reading."
+ },
+ {
+  "file": "IgorAntun__node-chat.md",
+  "lines": 59,
+  "bytes": 2691,
+  "h2": [
+   "Buy me a coffee",
+   "Features",
+   "Setup",
+   "Usage",
+   "License"
+  ],
+  "desc": "Project screenshot. Informative badges. Clear description. Easy installation/use instructions. Live demo."
+ },
+ {
+  "file": "JoyHak__MarkdownToBBCode.md",
+  "lines": 267,
+  "bytes": 34684,
+  "h2": [
+   "Markdown",
+   "html-tags>",
+   "spoilers-comments>",
+   "line-breaks>",
+   "Blocks",
+   "quotes>",
+   "lists>",
+   "GitHub links and references",
+   "github-links>",
+   "Command line"
+  ],
+  "desc": "Concise documentation. Colorful syntax conversion demonstration. Side-by-side comparison."
+ },
+ {
+  "file": "JoyHak__QuickSwitch.md",
+  "lines": 562,
+  "bytes": 34293,
+  "h2": [
+   "Installation",
+   "winget href=https://learn.microsoft.com/en-us/windows/package-manager>",
+   "chocolatey href=https://docs.chocolatey.org/en-us/why>",
+   "scoop href=https://github.com/ScoopInstaller/Scoop/wiki/So-What>",
+   "Appearance",
+   "Settings",
+   "Limitations",
+   "Compiling",
+   "Credits"
+  ],
+  "desc": "Project banner. Sequential structure. Spoilers to reduce visual cluttering. Helpful icons in headers. Clickable badges and hyperlinks. GIF demo."
+ },
+ {
+  "file": "L0garithmic__FastColabCopy.md",
+  "lines": 102,
+  "bytes": 4425,
+  "h2": [
+   "About The Project",
+   "Importing",
+   "Usage",
+   "Examples",
+   "Best Practice",
+   "Credits",
+   "Acknowledgements",
+   "Sponsors"
+  ],
+  "desc": "Project logo. Minimalist description. Badges. GIF demo. About The Project. How To Use. Examples. Credits. Additional Examples."
+ },
+ {
+  "file": "MananTank__radioactive-state.md",
+  "lines": 787,
+  "bytes": 20398,
+  "h2": [
+   "Features",
+   "Installation",
+   "✨ Creating a Radioactive State With `useRS` hook",
+   "⚡ Radioactive State is blazing fast !",
+   "Dealing with expensive initial State"
+  ],
+  "desc": "Badges (version, downloads, coverage, size), Twitter Intent, Project Logo, Feature list, Motivation, Installation, Example with GIFs, Emojis, Collapsible Sections, Live Demos, API detailed usage, FAQs, Chat link."
+ },
+ {
+  "file": "Martinsos__edlib.md",
+  "lines": 320,
+  "bytes": 17860,
+  "h2": [
+   "Features",
+   "Contents",
+   "Using Edlib in your project",
+   "Building",
+   "Usage and examples",
+   "API documentation",
+   "Alignment methods",
+   "Aligner",
+   "Running tests",
+   "Time and space complexity",
+   "Test data",
+   "Development and contributing",
+   "Publication",
+   "Acknowledgements",
+   "FAQ"
+  ],
+  "desc": "Informative badges (build, version, publication). Concise description. Feature list. TOC. Screenshots. Concise instructions with examples for building and including in your project. Common code examples to get you started quickly."
+ },
+ {
+  "file": "NASA__ogma.md",
+  "lines": 922,
+  "bytes": 36471,
+  "h2": [
+   "Table of Contents",
+   "Linux Installation",
+   "Mac installation",
+   "Troubleshooting",
+   "cFS Application Generation",
+   "ROS Application Generation",
+   "F' Component Generation",
+   "Generating Monitors from Diagrams",
+   "Struct Interface Generation"
+  ],
+  "desc": "Clear description. Feature list. Demo GIFs. Simple install instructions. Usage code samples. TOC for easy navigation."
+ },
+ {
+  "file": "NSRare__NSGIF.md",
+  "lines": 71,
+  "bytes": 3079,
+  "h2": [
+   "How it works",
+   "Add to your project",
+   "Practical use",
+   "Demo",
+   "Todo",
+   "License"
+  ],
+  "desc": "Project logo. GIF Demo. Usage artwork. Usage code samples."
+ },
+ {
+  "file": "PlexRipper__PlexRipper.md",
+  "lines": 27,
+  "bytes": 1293,
+  "h2": [],
+  "desc": "Multiple badges, project logo, feature list, explanation, demonstration video, TOC for easy navigation."
+ },
+ {
+  "file": "PostHog__posthog.md",
+  "lines": 185,
+  "bytes": 14485,
+  "h2": [
+   "PostHog is your product's context layer",
+   "Table of Contents",
+   "Getting started with PostHog",
+   "Setting up PostHog",
+   "Learning more about PostHog",
+   "Contributing",
+   "Open-source vs. paid",
+   "We're hiring!"
+  ],
+  "desc": "Custom-made section icons, demo GIF, deploy button, profile images for contributors, concise, clear structure, project logo."
+ },
+ {
+  "file": "QuangquyNguyenvo__Sameko-Dev-CPP.md",
+  "lines": 527,
+  "bytes": 35541,
+  "h2": [
+   "linux>"
+  ],
+  "desc": "A cute ocean-themed README with animated custom illustrations, playful section headers, a GIF demo and live download badges."
+ },
+ {
+  "file": "Redocly__redoc.md",
+  "lines": 183,
+  "bytes": 10253,
+  "h2": [
+   "About Redoc",
+   "Live demo",
+   "Redoc features",
+   "Usage",
+   "Redoc vs. hosted Redoc",
+   "Showcase",
+   "Configuration",
+   "Examples",
+   "Releases",
+   "Telemetry",
+   "Development"
+  ],
+  "desc": "Multiple badges, project logo, live demo link, GIF-animations of the key features, TL;DR usage."
+ },
+ {
+  "file": "Skydio__revup.md",
+  "lines": 297,
+  "bytes": 11817,
+  "h2": [
+   "First time setup",
+   "Create independent pull requests",
+   "Create relative pull requests",
+   "Modify pull requests",
+   "Pulling in upstream changes",
+   "Work with forks",
+   "Add reviewers / labels",
+   "Working on other branches",
+   "Review graph and patchsets",
+   "Repo config",
+   "User config",
+   "Git-dir config",
+   "Commit based development",
+   "Peer projects",
+   "Contributing & support",
+   "Disclaimer"
+  ],
+  "desc": "Project logo. Animated GIF demo + GIFs for major stages of the step-by-step tutorial. Concise explanation, installation instructions, and contribution section."
+ },
+ {
+  "file": "Stack-in-a-box__triumphmayflowerclub.com.md",
+  "lines": 355,
+  "bytes": 30575,
+  "h2": [
+   "Table of contents",
+   "Links",
+   "Versions",
+   "Roadmap",
+   "Development guide",
+   "Deployment",
+   "Contact",
+   "Copyright"
+  ],
+  "desc": "Stands-out because, while only a simple website, it is presented as a very open project for lesser-experienced developers to cut their teeth on, with a friendly, inclusive tone and accessible setup instructions. Includes many common elements found in other beautiful READMEs."
+ },
+ {
+  "file": "ai__size-limit.md",
+  "lines": 665,
+  "bytes": 21032,
+  "h2": [
+   "Who Uses Size Limit",
+   "How It Works",
+   "Usage",
+   "Reports",
+   "Config",
+   "Analyze with `--why`",
+   "JS API"
+  ],
+  "desc": "Project logo, clear description, screenshot, step-by-step installing instructions."
+ },
+ {
+  "file": "aimeos__aimeos-typo3.md",
+  "lines": 209,
+  "bytes": 9056,
+  "h2": [
+   "Table Of Contents",
+   "Installation",
+   "TYPO3 Setup",
+   "Site Setup",
+   "Page Setup",
+   "License",
+   "Links"
+  ],
+  "desc": "Project logo. Clear description of what the project does. Demo screenshot. TOC for easy navigation. Easy installation and setup sections with screenshots. Links for further reading."
+ },
+ {
+  "file": "alichtman__shallow-backup.md",
+  "lines": 333,
+  "bytes": 13299,
+  "h2": [],
+  "desc": "Clear description of what the project does. GIF Demo. TOC for easy navigation. Badges. Links for further reading. Simple install instructions."
+ },
+ {
+  "file": "alichtman__stronghold.md",
+  "lines": 97,
+  "bytes": 3564,
+  "h2": [],
+  "desc": "Project logo. Clear description of what the project does. GIF Demo. TOC for easy navigation. Badges. Links for further reading. Simple install instructions."
+ },
+ {
+  "file": "amitmerchant1990__electron-markdownify.md",
+  "lines": 123,
+  "bytes": 4630,
+  "h2": [
+   "Key Features",
+   "How To Use",
+   "Download",
+   "Emailware",
+   "Credits",
+   "Related",
+   "Support",
+   "You may also like...",
+   "License"
+  ],
+  "desc": "Project logo. Minimalist description of what it is. GIF demo of the project. Key features. How to install guide. Credits."
+ },
+ {
+  "file": "amplication__amplication.md",
+  "lines": 271,
+  "bytes": 18461,
+  "h2": [
+   "Introduction",
+   "Usage",
+   "Development",
+   "Resources",
+   "contributing_anchor>",
+   "Contributing",
+   "Contributors",
+   "License"
+  ],
+  "desc": "Clear project logo. Brief explanation. All features explained. Clean documentation. Useful links (website, docs, discord). List of contributors with their pictures and usernames."
+ },
+ {
+  "file": "aregtech__areg-sdk.md",
+  "lines": 504,
+  "bytes": 32624,
+  "h2": [
+   "Quick start[![](./docs/img/pin.svg)](#quick-start)",
+   "Table of Contents[![](./docs/img/pin.svg)](#table-of-contents)",
+   "Use cases[![](./docs/img/pin.svg)](#use-cases)",
+   "Why Areg[![](./docs/img/pin.svg)](#why-areg)",
+   "How it works[![](./docs/img/pin.svg)](#how-it-works)",
+   "Performance[![](./docs/img/pin.svg)](#performance)",
+   "Agentic coding[![](./docs/img/pin.svg)](#agentic-coding)",
+   "Embedded ready[![](./docs/img/pin.svg)](#embedded-ready)",
+   "Areg vs. alternatives[![](./docs/img/pin.svg)](#areg-vs-alternatives)",
+   "Getting started[![](./docs/img/pin.svg)](#getting-started)",
+   "Tools[![](./docs/img/pin.svg)](#tools)",
+   "Project status and roadmap[![](./docs/img/pin.svg)](#project-status)",
+   "License and community[![](./docs/img/pin.svg)](#license)"
+  ],
+  "desc": "Logo. Multiple info and statistics badges. List of contributors and stargazers with pictures. TOC and \"Back to top\" links for easy navigation. Headlines with graphics. Topic hide/show menu. Project description and philosophy. Clone and integration instructions. Quick build with multiple tools. Tools configuration instructions. Reference to examples and Demo projects. Reference to use cases. References to guidance and Wiki pages. Links with badges to contact. Links with badges to share the project on social networks."
+ },
+ {
+  "file": "athityakumar__colorls.md",
+  "lines": 258,
+  "bytes": 10061,
+  "h2": [],
+  "desc": "Multiple badges. Clean screenshots. Simple install instructions. TOC for easy navigation. Good contributor guidelines."
+ },
+ {
+  "file": "aurumz-rgb__ReviewAid.md",
+  "lines": 695,
+  "bytes": 30755,
+  "h2": [
+   "⚡ Usage (Online)",
+   "⚡ Usage (run streamlit Locally)",
+   "🚀 Features",
+   "📝 Important Notes",
+   "⭐ Confidence Score Interpretation",
+   "License"
+  ],
+  "desc": "Project banner with academic badges. Features architecture diagrams, AI provider logos, collapsible workflows, and comparison tables."
+ },
+ {
+  "file": "brenocq__implot3d.md",
+  "lines": 169,
+  "bytes": 11512,
+  "h2": [
+   "🚀 Features",
+   "🛠️ Usage",
+   "🎨 Demos",
+   "⚠️ Extremely Important Note",
+   "🤝 Contributing",
+   "📄 License"
+  ],
+  "desc": "Project banner with GIFs. Link to online demo. Multiple CI badges. Dynamic roadmap with auto-updating SVGs that reflect feature discussions in real-time, powered by GitHub Actions. Displays the 5 most recent discussions with clickable images for quick access. Clean, well-structured layout with intuitive navigation and star history."
+ },
+ {
+  "file": "choojs__choo.md",
+  "lines": 701,
+  "bytes": 32635,
+  "h2": [
+   "Table of Contents",
+   "Features",
+   "Example",
+   "Philosophy",
+   "Events",
+   "State",
+   "Routing",
+   "Server Rendering",
+   "Components",
+   "Optimizations",
+   "FAQ",
+   "API",
+   "Installation",
+   "See Also",
+   "Support",
+   "License"
+  ],
+  "desc": "Badges, clean, clear. Beautiful little menu above the fold with useful links. An FAQ inside of it for the main questions. Backers. Good language."
+ },
+ {
+  "file": "chroline__well_app.md",
+  "lines": 123,
+  "bytes": 5427,
+  "h2": [],
+  "desc": "Features attention-grabbing project thumbnail with clean badges, as well as download information and quick navigation links. Organized into multiple descriptive sections, each of which have a title with a yellow emoji. Includes details about the project itself, as well as the technologies used and how to contribute."
+ },
+ {
+  "file": "create-go-app__cli.md",
+  "lines": 315,
+  "bytes": 13704,
+  "h2": [
+   "⚡️ Quick start",
+   "📖 Project Wiki",
+   "📝 Production-ready project templates",
+   "🚚 Pre-configured Ansible roles",
+   "⭐️ Project assistance",
+   "❗️ Support the author",
+   "🏆 A win-win cooperation",
+   "🔥 Other projects from the author",
+   "⚠️ License"
+  ],
+  "desc": "Clean project logo. Useful badges (version, code style, test cover, docs). Clear readme with quickstart, understandable installation and usage manual, video screencast, ToC with well-documented project features (with a demo recording of the work in the terminal), project philosophy notes (\"the why another\"), most frequently asked questions, and more."
+ },
+ {
+  "file": "dbt-labs__dbt-core.md",
+  "lines": 73,
+  "bytes": 4412,
+  "h2": [
+   "About dbt v2.0",
+   "Understanding dbt",
+   "Getting started",
+   "Join the dbt Community",
+   "Reporting bugs and contributing code",
+   "Code of Conduct",
+   "License"
+  ],
+  "desc": "Project banner, super clear description (friendly to people brand new to the product), screenshot of the docs the tool generates, and concise links to other comprehensive pages explaining Getting Started, Joining the dbt Community, Bug Reports, Code Contribution, and Code of Conduct"
+ },
+ {
+  "file": "dmunish__notecharts.md",
+  "lines": 146,
+  "bytes": 10292,
+  "h2": [
+   "Why notecharts?",
+   "Key Features",
+   "Installation",
+   "Usage",
+   "Notes",
+   "License & Attribution",
+   "Links"
+  ],
+  "desc": "High-fidelity project banner with a gallery of modern, designer-grade chart examples. Clear comparison to existing Python visualization tools and concise code snippets demonstrating its declarative API."
+ },
+ {
+  "file": "dmunish__reach.md",
+  "lines": 112,
+  "bytes": 7962,
+  "h2": [],
+  "desc": "Clear visual hierarchy. Makes extensive use of HTML and custom SVG icons. Makes use of ample imagery including banner, architecture diagram and screenshots. Explains the project's purpose, implementation and roadmap."
+ },
+ {
+  "file": "doomemacs__doomemacs.md",
+  "lines": 285,
+  "bytes": 14410,
+  "h2": [
+   "LLM Policy"
+  ],
+  "desc": "Beautiful and well organized. Centered title with section links and useful badges. Screenshot to show off the UI. Well-written introduction with a humorous quote that perfectly describes the project, plus a little demon that says \"Yay Evil!\" to complete the aesthetic. Concise and informative feature list followed by excellent installation instructions. Ends with helpful links to documentation and built-in shortcuts."
+ },
+ {
+  "file": "dowjones__react-dropdown-tree-select.md",
+  "lines": 670,
+  "bytes": 37713,
+  "h2": [
+   "React Dropdown Tree Select",
+   "Table of Contents",
+   "Screenshot",
+   "Demo",
+   "Install",
+   "Usage",
+   "Props",
+   "Styling and Customization",
+   "Keyboard navigation",
+   "Performance",
+   "FAQ",
+   "Development",
+   "License",
+   "Contributors"
+  ],
+  "desc": "Clear readme with GIF screenshot for quick demo. Multiple badges, concise ToC, online playground, storybook, detailed description and more."
+ },
+ {
+  "file": "dsplce-co__supabase-plus.md",
+  "lines": 267,
+  "bytes": 8934,
+  "h2": [
+   "🖤 Features",
+   "Table of Contents",
+   "📦 Installation",
+   "🧪 Usage",
+   "🛠️ Requirements",
+   "📄 License"
+  ],
+  "desc": "Well-thought-out structure. Quick summary of features in the intro. ToC. Each command's use case is explained in a relatable, entertaining language. Each command-specific section has a satisfying GIF demonstrating the feature to go with the description."
+ },
+ {
+  "file": "dutrevis__spark-resources-metrics-plugin.md",
+  "lines": 328,
+  "bytes": 16945,
+  "h2": [
+   "Table of Contents",
+   "User Guide",
+   "Developer Guide",
+   "Prior art",
+   "Next steps"
+  ],
+  "desc": "Highlights an interactive Mermaid diagram in the Developer section, showcasing the code architecture. Has a patch-inspired logo, useful badges (CI, coverage, version links), and a concise ToC. Installation section is well-organized with expandable blocks for different scenarios. Usage section covers current functionalities and examples, also with expandable blocks. Includes technology badges, and also prior art and next steps sections."
+ },
+ {
+  "file": "electrikhq__slate.md",
+  "lines": 287,
+  "bytes": 10114,
+  "h2": [
+   "Table of contents",
+   "Why Slate",
+   "Screenshots",
+   "Features",
+   "Quick start",
+   "Usage",
+   "Components",
+   "Theming",
+   "AI, agents & MCP",
+   "Requirements",
+   "Documentation",
+   "Development",
+   "Contributing",
+   "Security",
+   "License"
+  ],
+  "desc": "Project banner, status badges, and a tidy table of contents. Screenshot gallery of the docs site, a short why-this-readme comparison table, quickstart and usage snippets, and clear links out to full documentation."
+ },
+ {
+  "file": "emalderson__ThePhish.md",
+  "lines": 508,
+  "bytes": 35984,
+  "h2": [
+   "Table of contents",
+   "Overview",
+   "ThePhish example usage",
+   "Implementation",
+   "Installation",
+   "Configure the analyzers",
+   "Enable the *Mailer* responder",
+   "Use the whitelist",
+   "Contribution to TheHive4py",
+   "Contribution to Cortex-Analyzers",
+   "License",
+   "Academic publications",
+   "Who talks about ThePhish",
+   "GitHub repositories mentioning ThePhish",
+   "Credits"
+  ],
+  "desc": "Project logo, informative badges, useful TOC, clear description, screenshots, step-by-step installation and configuration guide, contributor guidelines, code of conduct, UML diagrams, coherent tags, issue and pull request templates, well-documented and well-commented code, examples."
+ },
+ {
+  "file": "eylon-44__Buzz-OS.md",
+  "lines": 161,
+  "bytes": 7568,
+  "h2": [
+   "quick-start-for-turtles>Quick Start for Turtles 🐢",
+   "manual-for-wizards>Manual for Wizards 🧙‍♂️",
+   "features>Features 🐦‍🔥",
+   "issues>Issues 🙈"
+  ],
+  "desc": "Project logo. Colorful emojis. GIFs for project demo, examples, and instructions. Fast and simple copy-paste instructions for installation and usage. Pretty table of contents. A quick overview of project's main features."
+ },
+ {
+  "file": "feberts__python-game-server.md",
+  "lines": 118,
+  "bytes": 4913,
+  "h2": [
+   "Implementing clients",
+   "Adding new games",
+   "Operating the server",
+   "About this project",
+   "Contributing",
+   "License"
+  ],
+  "desc": "A diagram that shows at a glance what the project is about. A clearly structured readme that shows everything a developer needs to know without getting lost in unnecessary details. Selected badges that only show relevant information."
+ },
+ {
+  "file": "github-changelog-generator__github-changelog-generator.md",
+  "lines": 368,
+  "bytes": 16114,
+  "h2": [
+   "Installation",
+   "Usage",
+   "Output example",
+   "Migrating from a manual changelog",
+   "Features and advantages of this project",
+   "Practical Use Cases",
+   "Am I missing some essential feature?",
+   "FAQ",
+   "Contributing",
+   "Contact us",
+   "License"
+  ],
+  "desc": "TOC for easy navigation. Concise project description. Installation and usage sections. Output example. Great feature overview. List of alternatives. FAQ."
+ },
+ {
+  "file": "gitpoint__git-point.md",
+  "lines": 122,
+  "bytes": 7109,
+  "h2": [
+   "Table of Contents",
+   "Introduction",
+   "Features",
+   "Feedback",
+   "Contributors",
+   "Build Process",
+   "Backers [![Backers on Open Collective](https://opencollective.com/git-point/backers/badge.svg)](#backers)",
+   "Sponsors [![Sponsors on Open Collective](https://opencollective.com/git-point/sponsors/badge.svg)](#sponsors)",
+   "Acknowledgments"
+  ],
+  "desc": "Clear description. Project Logo. App Store logos. TOC. Clean screenshots. List of features. Detailed installation process. Landing Page."
+ },
+ {
+  "file": "gofiber__fiber.md",
+  "lines": 893,
+  "bytes": 38753,
+  "h2": [
+   "🚚 Migrate",
+   "⚡️ Quickstart",
+   "Zero Allocation",
+   "🎯 Features",
+   "💡 Philosophy",
+   "⚠️ Limitations",
+   "💻 Development",
+   "💻 Code Contributors"
+  ],
+  "desc": "Clean project logo. Useful badges and links (languages switcher, code style, test cover, docs, Discord channel). Clear description of what the project does with quickstart, benchmark charts, well-documented code examples (with the ability to hide long content), project philosophy notes (\"the why of project\"), tables with project addons, list of contributors, star growth statistics, and more."
+ },
+ {
+  "file": "gowebly__gowebly.md",
+  "lines": 292,
+  "bytes": 14881,
+  "h2": [
+   "✨ Features",
+   "⚡️ Quick start",
+   "📖 Complete user guide",
+   "🎯 Motivation to create",
+   "🏆 A win-win cooperation",
+   "⚠️ License"
+  ],
+  "desc": "Clean project banner with logo. Useful badges and links (languages switcher, test cover, docs). Clear description of what the project does with quickstart, understandable feature list, links to the introduction video and article, well-documented CLI command examples, project philosophy notes (\"motivation to create\"), tables with project components, links to addons and helpers, list of stargazers, and more."
+ },
+ {
+  "file": "gui-cs__Terminal.Gui.md",
+  "lines": 116,
+  "bytes": 5316,
+  "h2": [
+   "Terminal.Gui enables building sophisticated console applications with modern UIs",
+   "Getting Started",
+   "Migration & Deep Dives"
+  ],
+  "desc": "Status badges (NuGet version, codecov, downloads, license). Project name and concise cross-platform tagline. Hero animation followed by the project logo. Versioning callout distinguishing the current v2 from the v1 maintenance line. Sample app demo GIF. Quick start with template install and a runnable C# example. Bulleted capability inventory across forms, data views, visualizations, text editors, file management, wizards, and cross-platform tooling."
+ },
+ {
+  "file": "haesleinhuepf__bia-bob.md",
+  "lines": 401,
+  "bytes": 19004,
+  "h2": [
+   "Usage",
+   "Disclaimer",
+   "Known issues",
+   "Installation",
+   "Add to startup code (optional)",
+   "Setting API keys",
+   "Configuration",
+   "Development",
+   "Extensibility",
+   "Similar projects",
+   "Issues"
+  ],
+  "desc": "LLM-powered coding assistant project with exemplary use of visual demonstration: sections are anchored by a GIF or screenshot of the feature in action, uses extensive examples, and copy-paste-ready configurations. Includes status badges of the project and references similar projects."
+ },
+ {
+  "file": "hmpl-language__hmpl.md",
+  "lines": 273,
+  "bytes": 13130,
+  "h2": [
+   "Introduction",
+   "Example",
+   "Basic usage",
+   "Usage with DOM",
+   "Why HMPL?",
+   "Features",
+   "Installation",
+   "Official Tools",
+   "Community support",
+   "Contribution",
+   "Star History",
+   "Roadmap",
+   "License"
+  ],
+  "desc": "Project logo, informative badges, clear description, step-by-step installation. Usage code samples. Useful Features."
+ },
+ {
+  "file": "htmlhint__HTMLHint.md",
+  "lines": 160,
+  "bytes": 4614,
+  "h2": [
+   "Table of Contents",
+   "🔧 Configuration"
+  ],
+  "desc": "Centered hero animation as the masthead. Concise tagline. Useful badges (npm version, OpenSSF best practices, downloads, license). Quick navigation links. Table of contents. Sectioned installation guide for local and global use, with both ESM and CommonJS code samples."
+ },
+ {
+  "file": "httpie__httpie.md",
+  "lines": 113,
+  "bytes": 4893,
+  "h2": [
+   "We lost 54k GitHub stars",
+   "Getting started",
+   "Features",
+   "Examples",
+   "Community & support",
+   "Contributing"
+  ],
+  "desc": "Description of what the project does. Demo screenshots. Project logo. TOC for easy navigation. Build badges. Quick and simple installation and usage sections. Includes an examples section."
+ },
+ {
+  "file": "hywax__mafl.md",
+  "lines": 161,
+  "bytes": 6547,
+  "h2": [
+   "🎯 Features",
+   "🚀 Getting started",
+   "📊 Services",
+   "🎨 Themes",
+   "🏆 Credits",
+   "📄 License"
+  ],
+  "desc": "Project logo. Clear description of what the project does. TOC for easy navigation. Usage code samples."
+ },
+ {
+  "file": "iharsh234__WebApp.md",
+  "lines": 83,
+  "bytes": 3204,
+  "h2": [
+   "Demo",
+   "Site",
+   "Mobile support",
+   "Built with",
+   "To-do",
+   "Team"
+  ],
+  "desc": "Project landing page. Clear description of what the project does. Demo screenshot. Simple install and usage sections. Includes an examples section with common uses and a mobile demo section."
+ },
+ {
+  "file": "ivanperez-keera__Yampa.md",
+  "lines": 532,
+  "bytes": 24709,
+  "h2": [
+   "Features",
+   "Table of Contents",
+   "Installation with GHC",
+   "Installation with MicroHs",
+   "Games and applications",
+   "Use in industry",
+   "Backends",
+   "Testing",
+   "Other projects",
+   "API documentation and tutorials",
+   "Publications",
+   "Discussions, issues and pull requests",
+   "Structure and internals",
+   "Style",
+   "Version control",
+   "Versioning model"
+  ],
+  "desc": "Clear description. Feature list. TOC for easy navigation. Simple install instructions. Usage code samples. Project samples with GIFs and links to app stores. Documentation and publications. Clear development / contribution rules."
+ },
+ {
+  "file": "karan__joe.md",
+  "lines": 135,
+  "bytes": 4580,
+  "h2": [
+   "Features",
+   "Installation",
+   "Usage",
+   "Contributing"
+  ],
+  "desc": "Project logo. Clear description of what the project does. GIF demo. Easy install and usage sections."
+ },
+ {
+  "file": "kopach__karma-sabarivka-reporter.md",
+  "lines": 135,
+  "bytes": 5595,
+  "h2": [
+   "📖 Table of Contents",
+   "✨ Features [🔝](#-table-of-contents)",
+   "📄 License [🔝](#-table-of-contents)",
+   "Stargazers over time"
+  ],
+  "desc": "Project logo. Useful badges, clear readme with screenshots for quick demo. Concise ToC."
+ },
+ {
+  "file": "lobehub__lobe-chat.md",
+  "lines": 524,
+  "bytes": 31832,
+  "h2": [
+   "✨ Features",
+   "📖 Documentation",
+   "🤝 Contributing"
+  ],
+  "desc": "Modern badge design. Clear feature introductions accompanied by visual design graphics. Ecosystem introduction. Descriptions of project characteristics and development methods. Contributors section."
+ },
+ {
+  "file": "lobehub__sd-webui-lobe-theme.md",
+  "lines": 578,
+  "bytes": 27430,
+  "h2": [
+   "📦 Extension Installation",
+   "✨ Feature Overview",
+   "📦 Ecosystem",
+   "🤝 Contributing"
+  ],
+  "desc": "Feature list and demo. I18n support. Navigation with Header and TOC. Clear instructions."
+ },
+ {
+  "file": "ma-shamshiri__Human-Activity-Recognition.md",
+  "lines": 310,
+  "bytes": 16461,
+  "h2": [],
+  "desc": "Beautiful table of contents. Project logo. Animated project banner. Complete project folder structure. Clear description of what the project does. Nice contributors' section. Easy navigation."
+ },
+ {
+  "file": "ma-shamshiri__Pacman-Game.md",
+  "lines": 233,
+  "bytes": 12379,
+  "h2": [],
+  "desc": "Beautiful table of contents. Project logo. Animated project banner. Suitable GIFs to display each part of the project. Complete list of project files in the repo along with their function. Complete execution instruction."
+ },
+ {
+  "file": "ma-shamshiri__Spam-Detector.md",
+  "lines": 97,
+  "bytes": 5806,
+  "h2": [],
+  "desc": "Complete project file description. Project logo. Animated project banner. Concise project description. Clear execution instruction."
+ },
+ {
+  "file": "mkosir__react-parallax-tilt.md",
+  "lines": 248,
+  "bytes": 10026,
+  "h2": [
+   "Install",
+   "Features",
+   "Example",
+   "Props",
+   "Gyroscope - Device Orientation",
+   "Development",
+   "Contributing"
+  ],
+  "desc": "GIF demo. Multiple badges. Feature list. Great live demo with code examples. Easy to follow instructions for local development set up."
+ },
+ {
+  "file": "nhn__tui.editor.md",
+  "lines": 199,
+  "bytes": 11695,
+  "h2": [
+   "📦 Packages",
+   "🎨 Features",
+   "🔧 Pull Request Steps",
+   "🚀 Used By"
+  ],
+  "desc": "Project logo. Clear overview of project features with a demo GIF. Badges. TOC for easy navigation. Colorful icons in front of titles."
+ },
+ {
+  "file": "owloops__updo.md",
+  "lines": 461,
+  "bytes": 16432,
+  "h2": [
+   "Features",
+   "Table of Contents",
+   "Installation",
+   "Usage",
+   "Configuration File",
+   "Multi-Region Monitoring",
+   "Webhook Notifications",
+   "Prometheus & Grafana Integration",
+   "Structured Logging",
+   "Keyboard Shortcuts",
+   "Exit Codes",
+   "Community"
+  ],
+  "desc": "Well-structured, visually appealing, and provides comprehensive information about the tool, from its purpose and features to installation and usage, in a clear and user-friendly manner."
+ },
+ {
+  "file": "php-censor__php-censor.md",
+  "lines": 180,
+  "bytes": 6125,
+  "h2": [
+   "System requirements",
+   "Features",
+   "Changelog",
+   "Installing",
+   "Updating",
+   "Configuring project",
+   "Migrations",
+   "Code style",
+   "Tests",
+   "Documentation",
+   "License"
+  ],
+  "desc": "Multiple badges, project logo, feature list, video demo, step-by-step installation and upgrading instructions, TOC for easy navigation."
+ },
+ {
+  "file": "priyavrat-misra__xrays-and-gradcam.md",
+  "lines": 230,
+  "bytes": 9901,
+  "h2": [
+   "Contents",
+   "Introduction",
+   "Overview",
+   "Steps",
+   "Results",
+   "Usage",
+   "Conclusions",
+   "References"
+  ],
+  "desc": "TOC for easy navigation. Clear introduction of what the project does. Complete list of all files in the repo and what their function is. Usage section. Clean and concise tables."
+ },
+ {
+  "file": "refinedev__refine.md",
+  "lines": 237,
+  "bytes": 10233,
+  "h2": [
+   "What is Refine CORE?",
+   "⚡ Try Refine CORE",
+   "Quick Start",
+   "Use cases",
+   "Key Features",
+   "Learning Refine CORE",
+   "Contribution",
+   "Contributors ♥️ Thanks",
+   "License"
+  ],
+  "desc": "Clean project logo. Brief description at top. Multiple badges. Usage description and examples. Use cases and demo links. Screenshots. Key Features. Contributors. Stargazers. Contribution guidelines."
+ },
+ {
+  "file": "release-it__release-it.md",
+  "lines": 470,
+  "bytes": 18478,
+  "h2": [
+   "Installation",
+   "Usage",
+   "Yarn & pnpm",
+   "Monorepos",
+   "Global Installation",
+   "Containerized",
+   "Videos, articles & examples",
+   "Configuration",
+   "Interactive vs. CI mode",
+   "Latest version",
+   "Git",
+   "npmjs.com Releases",
+   "GitHub Releases",
+   "GitLab Releases",
+   "Changelog",
+   "Publish to npm",
+   "Manage pre-releases",
+   "Update or re-run existing releases",
+   "Hooks",
+   "Dry Runs",
+   "Troubleshooting & debugging",
+   "Plugins",
+   "Use release-it programmatically",
+   "Projects using release-it",
+   "Node.js version support",
+   "Links",
+   "License"
+  ],
+  "desc": "Clear overview of project features with a demo GIF. Badges. Expandable TOC. Usage description and examples. Contribution guidelines. Detailed releases."
+ },
+ {
+  "file": "rstacruz__hicat.md",
+  "lines": 72,
+  "bytes": 1757,
+  "h2": [
+   "Installation",
+   "Tips and tricks",
+   "Btw",
+   "Thanks"
+  ],
+  "desc": "GIF demo. Easy installation and setup sections with screenshots. Build badges. Great examples of use cases."
+ },
+ {
+  "file": "ryanoasis__nerd-fonts.md",
+  "lines": 875,
+  "bytes": 52258,
+  "h2": [
+   "Important Notices",
+   "Table of Contents",
+   "TL;DR",
+   "Features",
+   "Glyph Sets",
+   "Patched Fonts",
+   "Font Installation",
+   "font-patcher",
+   "gotta-patch-em-all>",
+   "Gotta Patch 'em All Font Patcher!",
+   "Contributing",
+   "Common Problems",
+   "Unstable File Paths",
+   "Other Good Fonts to Patch",
+   "Project Motivation",
+   "Changelog",
+   "License"
+  ],
+  "desc": "Clean project logo. Brief description at top. Sankey diagram, quick links, badges, OS specific icons, TOC, detailed release changelog."
+ },
+ {
+  "file": "sebyddd__SDVersion.md",
+  "lines": 288,
+  "bytes": 7580,
+  "h2": [
+   "Requirements",
+   "Installation",
+   "Usage",
+   "API Reference",
+   "Privacy",
+   "Contributing",
+   "License"
+  ],
+  "desc": "Project logo. Build badges. Documentation structuring for multiple programming languages. Usage examples."
+ },
+ {
+  "file": "serpro69__kotlin-faker.md",
+  "lines": 209,
+  "bytes": 9130,
+  "h2": [
+   "ToC",
+   "About",
+   "Prerequisites",
+   "Installation",
+   "Usage",
+   "CLI",
+   "Test",
+   "Build and Deploy",
+   "Contributing",
+   "Thanks",
+   "License"
+  ],
+  "desc": "Project logo. Badges. Concise description and clear getting-started instructions with a link to the full documentation website. Test, build and contributing guidelines. Licence info."
+ },
+ {
+  "file": "shama__gaze.md",
+  "lines": 195,
+  "bytes": 8334,
+  "h2": [
+   "Usage",
+   "Documentation",
+   "Similar Projects",
+   "Contributing",
+   "Release History",
+   "License"
+  ],
+  "desc": "Project logo. Concise description. Feature list. Usage section. FAQ. Great API documentation. Release history."
+ },
+ {
+  "file": "shivrajsinhzala__transit-timetables.md",
+  "lines": 122,
+  "bytes": 7331,
+  "h2": [
+   "Refresh the timetables",
+   "Hosting",
+   "What Google may index",
+   "Brand",
+   "Ads",
+   "How a timetable is decided",
+   "Town-to-town pages",
+   "Licences and attribution",
+   "Related Projects"
+  ],
+  "desc": "Live production demo link. Clear problem statement, step-by-step pipeline commands, hosting architecture details, indexing strategy, and open data attribution."
+ },
+ {
+  "file": "shriyanyamali__JurisMercatus.md",
+  "lines": 204,
+  "bytes": 7118,
+  "h2": [
+   "Purpose",
+   "Features",
+   "Live Demo",
+   "Development Process",
+   "Infrastructure",
+   "Installation",
+   "How to Use",
+   "Constituent Repositories",
+   "Contributing",
+   "License",
+   "Attribution",
+   "Contact"
+  ],
+  "desc": "Project logo with badges and how to use GIF. Project purpose and development process. Simple but detailed installation instructions. License and attribution sections."
+ },
+ {
+  "file": "sidneycadot__oeis.md",
+  "lines": 74,
+  "bytes": 3864,
+  "h2": [],
+  "desc": "Overview. List of required dependencies. Complete list of all files in the repo and what their function is. Visual graph of how it all ties together."
+ },
+ {
+  "file": "sindresorhus__pageres.md",
+  "lines": 288,
+  "bytes": 6640,
+  "h2": [
+   "Install",
+   "Usage",
+   "API",
+   "Task runners",
+   "Built with Pageres",
+   "Related"
+  ],
+  "desc": "Project logo. Clear description of what the project does. Build badges. Demo screenshot. Simple install and usage sections. Includes an examples section with common uses."
+ },
+ {
+  "file": "sourcerer-io__sourcerer-app.md",
+  "lines": 136,
+  "bytes": 7957,
+  "h2": [],
+  "desc": "Clean animated screenshot. Customized call to action badge. Usage showcase."
+ },
+ {
+  "file": "sr6033__lterm.md",
+  "lines": 119,
+  "bytes": 5076,
+  "h2": [],
+  "desc": "Clean logo using characters. Brief updates on development. Detailed contribution guidelines. Contribution suggestions."
+ },
+ {
+  "file": "stevenfoncken__multitool-for-spotify-php.md",
+  "lines": 332,
+  "bytes": 11860,
+  "h2": [
+   "📖 Table of Contents",
+   "🚀 Getting Started",
+   "✨ Future Features",
+   "Changelog",
+   "Help & Questions",
+   "Contributing",
+   "🤝 Credits"
+  ],
+  "desc": "Concise introductory description. Clear overview of features. Why-section with easter egg (heading). Informative badges. Clear disclaimer. Step-by-step setup instructions. Expandable TOC. Headlines with emojis. Detailed usage section. Shortlinks at the top. Back-to-top link in the footer. Credits to third-party code/libraries."
+ },
+ {
+  "file": "sultan99__react-on-lambda.md",
+  "lines": 335,
+  "bytes": 8121,
+  "h2": [
+   "Features",
+   "Benchmarks",
+   "Examples",
+   "Getting started",
+   "API documentation",
+   "Editor configuration",
+   "Feedback"
+  ],
+  "desc": "Project logo, comics to present the main idea, badges, examples with code snippets, demo projects, api documentations, editor configurations."
+ },
+ {
+  "file": "sulu__sulu.md",
+  "lines": 73,
+  "bytes": 4721,
+  "h2": [
+   "🚀&nbsp; Installation and Documentation",
+   "🤝&nbsp; Found a bug? Missing a specific feature?"
+  ],
+  "desc": "Project logo, useful badges, clear instructions on where to find more information and report bugs, GIF screenshots, nice use of emoticons."
+ },
+ {
+  "file": "supunlakmal__thismypc.md",
+  "lines": 213,
+  "bytes": 10613,
+  "h2": [
+   "App Screenshots",
+   "Folder Structure",
+   "What (This my pc) ?",
+   "Why (This my pc) ?",
+   "How to (Wiki) ?",
+   "Developing",
+   "Angular Project",
+   "Electron Project",
+   "Node Server",
+   "Graphql",
+   "REST API",
+   "Database",
+   "Licensing"
+  ],
+  "desc": "Project logo. Useful badges. Website URL. Screenshot. GIF step-by-step instructions for installation. Project folder structure."
+ },
+ {
+  "file": "teles__array-mixer.md",
+  "lines": 290,
+  "bytes": 8332,
+  "h2": [
+   "Table of contents",
+   "What's new in v1",
+   "Documentation",
+   "Installation",
+   "Playground",
+   "Quick start",
+   "API",
+   "Examples",
+   "TypeScript support",
+   "Contributing",
+   "License",
+   "Special thanks"
+  ],
+  "desc": "Clean project logo, badges. Table of contents. Contribution section. Many illustrated examples."
+ },
+ {
+  "file": "thelounge__thelounge.md",
+  "lines": 95,
+  "bytes": 3818,
+  "h2": [
+   "Overview",
+   "Installation and usage",
+   "Development setup"
+  ],
+  "desc": "Project logo. Useful badges and links (website, docs, demo). Screenshot. Feature list. Step-by-step instructions for installation, development, and testing. Link to the contribution guide. Good mobile summary."
+ },
+ {
+  "file": "themerdev__themer.md",
+  "lines": 402,
+  "bytes": 29510,
+  "h2": [
+   "Table of contents",
+   "Getting started",
+   "CLI documentation",
+   "API documentation",
+   "Themer color sets",
+   "Themer templates",
+   "Prior art",
+   "Contributing"
+  ],
+  "desc": "Project logo. Visual description (flowchart) of what the project does. Build badges. TOC. Demo screenshot. Concise installation and usage sections, including common workflows. Colorful previews."
+ },
+ {
+  "file": "treeverse__dvc.md",
+  "lines": 295,
+  "bytes": 12874,
+  "h2": [],
+  "desc": "ReStructuredText format example, PyPi compatible. Logo, custom website-like menu. Smooth how-it-works animation. Badges. Nice contribution section with the hall-of-fame."
+ },
+ {
+  "file": "vhesener__Closures.md",
+  "lines": 228,
+  "bytes": 9703,
+  "h2": [],
+  "desc": "Project logo, cognitive funnel, animated examples. Color-coordinated. Clean documentation."
+ },
+ {
+  "file": "voltagent__voltagent.md",
+  "lines": 370,
+  "bytes": 19070,
+  "h2": [
+   "⚡ Quick Start",
+   "Examples",
+   "Learning VoltAgent",
+   "Contribution",
+   "Contributor ♥️ Thanks",
+   "License"
+  ],
+  "desc": "Clean project logo. Useful badges and links (website, docs, demo). Screenshot. Clear code examples amongst the feature list. Quickstart example."
+ },
+ {
+  "file": "xnbox__DeepfakeHTTP.md",
+  "lines": 941,
+  "bytes": 39675,
+  "h2": [],
+  "desc": "Original hero section. Clear navigation. Minimalist design. Appendices."
+ },
+ {
+  "file": "yeaight7__awesome-ai-devtools.md",
+  "lines": 742,
+  "bytes": 144984,
+  "h2": [
+   "Why this exists",
+   "Start here",
+   "Explore by intent",
+   "Comparison Matrix",
+   "Browse The Shelves",
+   "New Arrivals",
+   "Needs review",
+   "Submit a tool",
+   "Roadmap"
+  ],
+  "desc": "Auto-Generated README built from structured metadata, with a custom SVG header, comparison matrix, category index, tool tables, and review-backed summaries."
+ },
+ {
+  "file": "yvann-ba__ft_transcendence.md",
+  "lines": 87,
+  "bytes": 3930,
+  "h2": [
+   "How to Run It ⚙️",
+   "How It Works 🧠"
+  ],
+  "desc": "Minimalist Project banner, clear GIF gallery in table layout. Colorful architecture diagram. Clear tech stack description. Team section with contributor avatars."
+ },
+ {
+  "file": "zenml-io__zenml.md",
+  "lines": 246,
+  "bytes": 14477,
+  "h2": [
+   "🚀 Get Started (5 minutes)",
+   "📚 More examples",
+   "🤝 Join ML Engineers Building the Future of AI"
+  ],
+  "desc": "Clean project logo. Useful TOC. Clear code examples amongst the feature list. Quickstart example."
+ }
+]

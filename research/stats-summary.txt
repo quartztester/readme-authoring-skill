@@ -1,0 +1,107 @@
+{
+ "n": 102,
+ "lines_med": 231.5,
+ "lines_mean": 296.4,
+ "bytes_med": 10272.5,
+ "bytes_mean": 16070.0,
+ "badges_med": 5.0,
+ "badges_mean": 7.0,
+ "imgs_med": 11.0,
+ "imgs_mean": 17.2,
+ "gifs_med": 0.0,
+ "gifs_mean": 0.7,
+ "code_blocks_med": 5.0,
+ "code_blocks_mean": 7.4,
+ "tables_med": 0.0,
+ "tables_mean": 14.1,
+ "n_h2_med": 8.0,
+ "n_h2_mean": 7.9,
+ "centered": "61%",
+ "lead_img": "91%",
+ "lead_badge": "45%",
+ "html_div": "75%",
+ "backtotop": "15%",
+ "starhist_url": "3%",
+ "toc": "33%",
+ "video": "10%",
+ "license_word": "62%",
+ "donate": "23%",
+ "giscus_disc": "47%",
+ "weblate": "0%",
+ "contrib_wall": "11%",
+ "mermaid": "2%",
+ "emoji_in_head": "24%",
+ "details": "102%",
+ "sec_features": "46%",
+ "sec_install": "69%",
+ "sec_usage": "61%",
+ "sec_contributing": "59%",
+ "sec_license": "53%",
+ "sec_faq": "10%",
+ "sec_roadmap": "14%",
+ "sec_architecture": "16%",
+ "sec_acknowledge": "24%",
+ "sec_sponsors": "27%",
+ "sec_community": "20%",
+ "sec_docs_link": "31%",
+ "sec_demo": "17%",
+ "sec_motivation": "28%",
+ "sec_techstack": "18%",
+ "sec_alternatives": "11%",
+ "sec_toc": "33%",
+ "sec_starhist": "2%",
+ "sec_deploy": "14%",
+ "sec_cite": "5%",
+ "sec_tests": "10%",
+ "sec_troubleshoot": "8%"
+}
+
+TOP H2 HEADINGS:
+ 29 license
+ 24 features
+ 23 table of contents
+ 19 contributing
+ 18 installation
+ 18 usage
+  8 <img src="https//api.iconify.design/luci
+  8 getting started
+  7 quick start
+  6 credits
+  6 documentation
+  6 examples
+  6 development
+  5 overview
+  4 faq
+  4 links
+  4 introduction
+  4 changelog
+  3 support
+  3 how to use
+  3 acknowledgements
+  3 thanks
+  3 api documentation
+  3 demo
+  3 configuration
+  3 roadmap
+  3 key features
+  3 contributors
+  3 🤝 contributing
+  3 📄 license
+  3 example
+  3 api
+  3 install
+  3 contribution
+  2 about
+  2 quickstart
+  2 📦 packages
+  2 📃 license
+  2 updating
+  2 results
+  2 references
+  2 api reference
+  2 testing
+  2 limitations
+  2 download
+
+SIZE DIST: lines
+{'120-200': 21, '350+': 26, '200-350': 34, '60-120': 19, '<60': 2}
