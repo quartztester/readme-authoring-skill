@@ -5,7 +5,12 @@
 
 <div align="center">
 
-  <!-- TODO: add logo at docs/logo.png, or use an existing image from the repo -->
+  <!-- TODO: add logo at docs/logo.png, or use an existing image from the repo.
+       Dark-mode-aware variant (PostHog pattern) if the logo needs a light version on dark:
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/logo-dark.svg">
+    <img src="docs/logo.png" alt="APP logo" width="200">
+  </picture> -->
   <img src="docs/logo.png" alt="APP logo" width="200"/>
 
   # APP NAME
@@ -24,9 +29,16 @@
 
 </div>
 
-<!-- Hero: the app doing its main job. A short GIF beats a static image. -->
+<!-- Hero: the app doing its main job. A short GIF beats a static image.
+     CLI tools: script the GIF with `vhs` so it regenerates when the tool changes. -->
 ![APP in use](docs/screenshot-main.png)
 *Caption: one line about what's happening.*
+
+<!-- Known gotcha every user hits (system dependency, unstable paths)? One line here:
+## Important notices
+
+- Brief one-line warning, details linked or in a <details> block below.
+-->
 
 ## Features
 
@@ -52,7 +64,8 @@ docker run -d --name app -p 8080:8080 ghcr.io/owner/app
 
 Build from source and full configuration: see the [documentation](https://example.com/docs).
 
-<!-- Library instead of an app? Use:
+<!-- Library/CLI instead of an app: usage code is the demo. Snippet goes between
+Features and Quick start, one example per core capability, linted like code:
 ```bash
 npm install app   # or pip install app
 ```
@@ -60,6 +73,15 @@ npm install app   # or pip install app
 import { app } from 'app';
 app.run();
 ```
+-->
+
+<!-- Secondary depth with nowhere to link (FAQ, alt install options, long tables):
+<details>
+<summary>More install options</summary>
+
+Content here, never install or usage basics.
+
+</details>
 -->
 
 ## Documentation
